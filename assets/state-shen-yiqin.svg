@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-labelledby="title desc">
+  <title id="title">谌贻琴姓名档案占位图</title>
+  <desc id="desc">公开版本暂不展示官网照片，等待图片复用权利审查。</desc>
+  <rect width="400" height="500" fill="#e7dfcf"/>
+  <rect x="18" y="18" width="364" height="464" fill="none" stroke="#887f70" stroke-width="1"/>
+  <path d="M18 96h364M18 404h364" stroke="#c8beab" stroke-width="1"/>
+  <path d="M54 57h86" stroke="#a52a20" stroke-width="4"/>
+  <text x="54" y="78" fill="#6f695e" font-family="monospace" font-size="12" letter-spacing="2">PUBLIC RECORD</text>
+  <text x="200" y="248" text-anchor="middle" fill="#191711" font-family="Songti SC, STSong, serif" font-size="68" font-weight="700" letter-spacing="8">谌贻琴</text>
+  <text x="200" y="296" text-anchor="middle" fill="#a52a20" font-family="PingFang SC, sans-serif" font-size="20">国务委员</text>
+  <text x="200" y="441" text-anchor="middle" fill="#6f695e" font-family="PingFang SC, sans-serif" font-size="13">照片待复用权利审查</text>
+</svg>

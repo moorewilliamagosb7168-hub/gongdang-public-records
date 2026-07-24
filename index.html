@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="国务院、山东省及青岛、济南、烟台现任政府领导公开信息首批试录。" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>公档｜公开履历档案</title>
+</head>
+<body>
+  <a class="skip-link" href="#archive-content">跳到公报正文</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#region=state" aria-label="公档首页">
+        <span class="brand-mark" aria-hidden="true">公</span>
+        <span class="brand-wording"><strong>公档</strong><small>PUBLIC RECORDS ARCHIVE</small></span>
+      </a>
+      <div class="header-statement">
+        <span class="statement-rule" aria-hidden="true"></span>
+        <p>独立公共信息整理项目</p>
+        <strong>不是政府官方网站</strong>
+      </div>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#region=state">地域目录</a>
+        <a href="#region=state&view=method">核验方法</a>
+        <a href="#region=all&view=leaders">首批总目</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="scope-notice" aria-label="收录范围说明">
+      <div class="notice-inner">
+        <span class="notice-label">首批试录</span>
+        <p>当前仅收录国务院、山东省人民政府及青岛、济南、烟台三市人民政府现任领导。所有记录均指向政府官网在线来源，不代表全国完整覆盖。</p>
+        <span class="notice-date">核验日期 2026-07-24</span>
+      </div>
+    </section>
+
+    <div class="archive-shell">
+      <aside class="directory" aria-labelledby="directory-title">
+        <div class="directory-heading">
+          <p>GEOGRAPHIC REGISTER</p>
+          <h2 id="directory-title">地域卷宗目录</h2>
+        </div>
+        <nav id="jurisdiction-nav" class="jurisdiction-nav" aria-label="已收录地域"></nav>
+        <div class="directory-legend">
+          <p><span class="legend-mark verified" aria-hidden="true"></span><strong>已核对现任目录</strong></p>
+          <p><span class="legend-mark partial" aria-hidden="true"></span><strong>履历字段持续补录</strong></p>
+          <small>“已核对”表示官网当前页面与人物页一致，不表示网页已经保存为不可变档案。</small>
+        </div>
+      </aside>
+
+      <section id="archive-content" class="archive-content" aria-live="polite">
+        <div id="loading-state" class="loading-state">
+          <span>正在装订首批公档</span>
+          <strong>读取数据与来源索引…</strong>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>公档 · 公开履历档案</strong>
+      <p>基于公开政府来源的独立信息整理；不提供官方认证、政务办理或任免解释。</p>
+    </div>
+    <div class="footer-meta">
+      <span>版本：首批试录 2026-01</span>
+      <span>范围：国家／山东／青岛／济南／烟台</span>
+      <a href="./PHOTO_SOURCES.md">照片来源清单</a>
+    </div>
+  </footer>
+
+  <dialog id="dossier-dialog" class="dossier-dialog" aria-labelledby="dossier-title">
+    <div class="dialog-sheet">
+      <button id="dialog-close" class="dialog-close" type="button" aria-label="关闭人物公档">关闭 ×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+
+  <template id="error-template">
+    <section class="error-state" role="alert">
+      <p>ARCHIVE UNAVAILABLE</p>
+      <h1>公档数据暂时无法读取</h1>
+      <p>请刷新页面；若仍无法打开，请确认本地预览服务正在运行。</p>
+      <button type="button" data-action="reload">重新读取</button>
+    </section>
+  </template>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
