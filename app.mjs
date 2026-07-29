@@ -4,6 +4,10 @@ import {
   getJurisdictionCounts,
   getJurisdictionPath,
 } from './logic.mjs';
+import {
+  evidenceFacts,
+  getEvidenceState,
+} from './evidence-ui.mjs';
 
 const archiveContent = document.querySelector('#archive-content');
 const jurisdictionNav = document.querySelector('#jurisdiction-nav');
@@ -14,6 +18,11 @@ const dialogClose = document.querySelector('#dialog-close');
 let archiveData = null;
 let query = '';
 let role = 'all';
+let level = 'all';
+let organizationSystem = 'all';
+let evidenceStatus = 'all';
+let workStatus = 'all';
+let verifiedAfter = '';
 let lastDialogTrigger = null;
 let suppressDialogCloseRoute = false;
 
@@ -44,10 +53,32 @@ function safeUrl(value) {
 function routeFromHash() {
   const params = new URLSearchParams(location.hash.replace(/^#/, ''));
   const knownRegions = new Set(['all', ...(archiveData?.jurisdictions.map((item) => item.id) ?? [])]);
-  const region = knownRegions.has(params.get('region')) ? params.get('region') : 'state';
+  const region = knownRegions.has(params.get('region')) ? params.get('region') : 'qingdao';
   const view = Object.hasOwn(viewLabels, params.get('view')) ? params.get('view') : 'leaders';
   const person = archiveData?.people.some((item) => item.id === params.get('person')) ? params.get('person') : null;
-  return { region, view, person };
+  const knownRoles = new Set(['all', ...(archiveData?.people.flatMap((item) => item.roleCategories ?? []) ?? [])]);
+  const knownLevels = new Set(['all', ...(archiveData?.jurisdictions.map((item) => item.level) ?? [])]);
+  const knownSystems = new Set(['all', 'government']);
+  const knownStatuses = new Set(['all', 'verified', 'not-published', 'conflict', 'source-unavailable', 'stale-review-required']);
+  const knownWorkStatuses = new Set(['all', 'published', 'not-published', 'pending']);
+  const routeRole = knownRoles.has(params.get('role')) ? params.get('role') : 'all';
+  const routeLevel = knownLevels.has(params.get('level')) ? params.get('level') : 'all';
+  const system = knownSystems.has(params.get('system')) ? params.get('system') : 'all';
+  const status = knownStatuses.has(params.get('status')) ? params.get('status') : 'all';
+  const work = knownWorkStatuses.has(params.get('work')) ? params.get('work') : 'all';
+  const after = /^\d{4}-\d{2}-\d{2}$/.test(params.get('after') ?? '') ? params.get('after') : '';
+  return {
+    region,
+    view,
+    person,
+    query: params.get('q') ?? '',
+    role: routeRole,
+    level: routeLevel,
+    organizationSystem: system,
+    evidenceStatus: status,
+    workStatus: work,
+    verifiedAfter: after,
+  };
 }
 
 function updateRoute(changes, replace = false) {
@@ -57,10 +88,30 @@ function updateRoute(changes, replace = false) {
   params.set('region', next.region);
   params.set('view', next.view);
   if (next.person) params.set('person', next.person);
+  if (next.query) params.set('q', next.query);
+  if (next.role !== 'all') params.set('role', next.role);
+  if (next.level !== 'all') params.set('level', next.level);
+  if (next.organizationSystem !== 'all') params.set('system', next.organizationSystem);
+  if (next.evidenceStatus !== 'all') params.set('status', next.evidenceStatus);
+  if (next.workStatus !== 'all') params.set('work', next.workStatus);
+  if (next.verifiedAfter) params.set('after', next.verifiedAfter);
   const hash = `#${params.toString()}`;
   if (replace) history.replaceState(null, '', hash);
   else history.pushState(null, '', hash);
   renderRoute();
+}
+
+function currentFilterOptions(jurisdictionId) {
+  return {
+    jurisdictionId,
+    query,
+    role,
+    level,
+    organizationSystem,
+    evidenceStatus,
+    workStatus,
+    verifiedAfter,
+  };
 }
 
 function regionContext(regionId) {
@@ -103,7 +154,23 @@ function renderDirectory(activeRegion) {
     control.addEventListener('click', () => {
       query = '';
       role = 'all';
-      updateRoute({ region: control.dataset.region, view: 'leaders', person: null });
+      level = 'all';
+      organizationSystem = 'all';
+      evidenceStatus = 'all';
+      workStatus = 'all';
+      verifiedAfter = '';
+      updateRoute({
+        region: control.dataset.region,
+        view: 'leaders',
+        person: null,
+        query: '',
+        role: 'all',
+        level: 'all',
+        organizationSystem: 'all',
+        evidenceStatus: 'all',
+        workStatus: 'all',
+        verifiedAfter: '',
+      });
       document.querySelector('#archive-content')?.scrollIntoView({ block: 'start' });
     });
   });
@@ -138,7 +205,28 @@ function issueHeader(region, peopleCount) {
 }
 
 function toolbar(regionId, view) {
-  const people = filterPeople(archiveData, { jurisdictionId: regionId, query, role });
+  const tabs = `<div class="view-tabs" role="tablist" aria-label="公报内容">
+    ${Object.entries(viewLabels).map(([id, label]) => `<button class="view-tab" type="button" role="tab" data-view="${id}" aria-selected="${view === id}">${label}</button>`).join('')}
+  </div>`;
+  if (view !== 'leaders') return tabs;
+
+  const people = filterPeople(archiveData, currentFilterOptions(regionId));
+  const roleOrder = ['总理', '副总理', '国务委员', '省长', '副省长', '市长', '副市长', '秘书长'];
+  const roleOptions = [...new Set(archiveData.people.flatMap((item) => item.roleCategories ?? []))]
+    .sort((a, b) => roleOrder.indexOf(a) - roleOrder.indexOf(b));
+  const levelOrder = ['国家级', '省级', '地级市', '县级', '乡镇/街道'];
+  const levelOptions = [...new Set(archiveData.jurisdictions.map((item) => item.level))]
+    .sort((a, b) => levelOrder.indexOf(a) - levelOrder.indexOf(b));
+  const filterChips = [
+    query ? ['query', `关键词：${query}`] : null,
+    role !== 'all' ? ['role', `职务：${role}`] : null,
+    level !== 'all' ? ['level', `层级：${level}`] : null,
+    organizationSystem !== 'all' ? ['organizationSystem', '系统：政府'] : null,
+    evidenceStatus !== 'all' ? ['evidenceStatus', `状态：${getEvidenceState(evidenceStatus).label}`] : null,
+    workStatus !== 'all' ? ['workStatus', `分工：${({ published: '已公开', 'not-published': '未发布', pending: '待复核' })[workStatus]}`] : null,
+    verifiedAfter ? ['verifiedAfter', `核验不早于：${verifiedAfter}`] : null,
+  ].filter(Boolean);
+
   return `
     <div class="archive-toolbar">
       <div class="search-field">
@@ -146,26 +234,46 @@ function toolbar(regionId, view) {
         <input id="record-search" type="search" value="${escapeHtml(query)}" placeholder="姓名、职务或分工关键词" autocomplete="off" />
         <button class="search-submit" type="button" aria-label="执行检索">检</button>
       </div>
-      <select id="role-filter" class="role-filter" aria-label="按职务筛选">
-        <option value="all" ${role === 'all' ? 'selected' : ''}>全部职务</option>
-        <option value="副总理" ${role === '副总理' ? 'selected' : ''}>副总理</option>
-        <option value="国务委员" ${role === '国务委员' ? 'selected' : ''}>国务委员</option>
-        <option value="副省长" ${role === '副省长' ? 'selected' : ''}>副省长</option>
-        <option value="副市长" ${role === '副市长' ? 'selected' : ''}>副市长</option>
-        <option value="秘书长" ${role === '秘书长' ? 'selected' : ''}>秘书长</option>
-      </select>
+      <div class="filter-grid">
+        <label class="filter-field"><span>职务类别</span><select id="role-filter" class="role-filter">
+          <option value="all" ${role === 'all' ? 'selected' : ''}>全部职务</option>
+          ${roleOptions.map((item) => `<option value="${escapeHtml(item)}" ${role === item ? 'selected' : ''}>${escapeHtml(item)}</option>`).join('')}
+        </select></label>
+        <label class="filter-field"><span>行政层级</span><select id="level-filter" class="role-filter">
+          <option value="all" ${level === 'all' ? 'selected' : ''}>全部层级</option>
+          ${levelOptions.map((item) => `<option value="${escapeHtml(item)}" ${level === item ? 'selected' : ''}>${escapeHtml(item)}</option>`).join('')}
+        </select></label>
+        <label class="filter-field"><span>组织系统</span><select id="organization-system-filter" class="role-filter">
+          <option value="all" ${organizationSystem === 'all' ? 'selected' : ''}>全部系统</option>
+          <option value="government" ${organizationSystem === 'government' ? 'selected' : ''}>政府系统</option>
+        </select></label>
+        <label class="filter-field"><span>字段状态</span><select id="evidence-status-filter" class="role-filter">
+          <option value="all" ${evidenceStatus === 'all' ? 'selected' : ''}>全部状态</option>
+          <option value="verified" ${evidenceStatus === 'verified' ? 'selected' : ''}>已核验</option>
+          <option value="not-published" ${evidenceStatus === 'not-published' ? 'selected' : ''}>官方未发布</option>
+          <option value="conflict" ${evidenceStatus === 'conflict' ? 'selected' : ''}>来源冲突</option>
+          <option value="source-unavailable" ${evidenceStatus === 'source-unavailable' ? 'selected' : ''}>来源暂不可用</option>
+          <option value="stale-review-required" ${evidenceStatus === 'stale-review-required' ? 'selected' : ''}>需要重新核验</option>
+        </select></label>
+        <label class="filter-field"><span>工作分工</span><select id="work-status-filter" class="role-filter">
+          <option value="all" ${workStatus === 'all' ? 'selected' : ''}>全部分工状态</option>
+          <option value="published" ${workStatus === 'published' ? 'selected' : ''}>只看已公开分工</option>
+          <option value="not-published" ${workStatus === 'not-published' ? 'selected' : ''}>只看官方未发布</option>
+          <option value="pending" ${workStatus === 'pending' ? 'selected' : ''}>只看待复核证据</option>
+        </select></label>
+        <label class="filter-field date-filter"><span>核验日期不早于</span><input id="verified-after-filter" type="date" value="${escapeHtml(verifiedAfter)}" /></label>
+      </div>
       <div class="result-count" aria-live="polite"><strong>${people.length}</strong><span>条匹配记录</span></div>
     </div>
-    <div class="view-tabs" role="tablist" aria-label="公报内容">
-      ${Object.entries(viewLabels).map(([id, label]) => `<button class="view-tab" type="button" role="tab" data-view="${id}" aria-selected="${view === id}">${label}</button>`).join('')}
-    </div>`;
+    ${filterChips.length ? `<div class="active-filters" aria-label="已选检索条件"><span>已选条件</span>${filterChips.map(([key, label]) => `<button type="button" data-clear-filter="${key}">${escapeHtml(label)} <b aria-hidden="true">×</b></button>`).join('')}<button class="clear-all-filters" type="button" data-action="clear-search">全部清除</button></div>` : ''}
+    ${tabs}`;
 }
 
 function personRow(person, index) {
   return `
     <button class="person-row" type="button" data-person-id="${escapeHtml(person.id)}">
       <span class="person-index">${String(index + 1).padStart(2, '0')}</span>
-      <img class="person-thumb" src="${escapeHtml(person.photoLocal)}" alt="" width="58" height="74" loading="lazy" />
+      <img class="person-thumb" src="${escapeHtml(person.photo)}" alt="" width="58" height="74" loading="lazy" />
       <span class="person-name">${escapeHtml(person.name)}</span>
       <span class="person-role">${escapeHtml(person.role)}</span>
       <span class="person-current">${escapeHtml(person.current)}</span>
@@ -200,21 +308,30 @@ function sourceBulletin(region) {
 
 function leadersView(region) {
   const jurisdictionId = region.id;
-  const people = filterPeople(archiveData, { jurisdictionId, query, role });
-  const shouldFeature = jurisdictionId !== 'all' && !query && role === 'all';
+  const people = filterPeople(archiveData, currentFilterOptions(jurisdictionId));
+  const shouldFeature = (
+    jurisdictionId !== 'all'
+    && !query
+    && role === 'all'
+    && level === 'all'
+    && organizationSystem === 'all'
+    && evidenceStatus === 'all'
+    && workStatus === 'all'
+    && !verifiedAfter
+  );
   const featured = shouldFeature ? getFeaturedPerson(people) : null;
   const roster = featured ? people.filter((item) => item.id !== featured.id) : people;
 
   const featuredMarkup = featured ? `
     <article class="featured-record">
-      <div class="featured-photo"><img src="${escapeHtml(featured.photoLocal)}" alt="${escapeHtml(featured.name)}姓名档案占位图" width="400" height="500" /></div>
+      <div class="featured-photo"><img src="${escapeHtml(featured.photo)}" alt="${escapeHtml(featured.photoAlt ?? `${featured.name}姓名档案图`)}" width="400" height="500" /></div>
       <div class="featured-copy">
         <p class="record-overline">本卷主责 · VERIFIED CURRENT DIRECTORY</p>
         <h3>${escapeHtml(featured.name)}</h3>
         <p class="featured-role">${escapeHtml(featured.role)}</p>
         <p class="current-text">${escapeHtml(featured.current)}</p>
-        <div class="record-flags"><span class="record-flag verified">现任目录已核对</span><span class="record-flag">官方人物页</span><span class="record-flag">照片待权利复核</span></div>
-        <button class="open-record" type="button" data-person-id="${escapeHtml(featured.id)}">打开人物公档</button>
+        <div class="record-flags"><span class="record-flag verified">现任目录已核对</span><span class="record-flag">官方人物页</span><span class="record-flag">${featured.profileSupplement?.photo ? '官网来源照片' : '自制姓名档案图'}</span></div>
+        <div class="record-actions"><button class="open-record" type="button" data-person-id="${escapeHtml(featured.id)}">快速查看</button><a class="permanent-link" href="./${escapeHtml(featured.permanentUrl)}">人物永久页</a></div>
       </div>
     </article>` : '';
 
@@ -250,11 +367,12 @@ function organizationsView(region) {
             <div class="jurisdiction-source-row">
               <h3>${escapeHtml(item.name)}</h3>
               <p>${escapeHtml(item.fullName)} · ${item.departments.length} 个代表性机构条目</p>
-              <button type="button" data-region-view="${escapeHtml(item.id)}">查看本卷</button>
+              <div class="record-actions"><button type="button" data-region-view="${escapeHtml(item.id)}">查看本卷</button><a class="permanent-link" href="./${escapeHtml(item.permanentUrl)}">地域永久页</a></div>
             </div>`).join('')}
         </div>
       </section>`;
   }
+  const organizations = (archiveData.organizations ?? []).filter((item) => item.jurisdictionId === region.id && item.type !== 'government');
   return `
     <section aria-labelledby="org-title">
       <div class="section-heading">
@@ -262,7 +380,7 @@ function organizationsView(region) {
         <p>当前展示代表性条目，不将其表述为完整机构清单；完整设置以官方目录为准。</p>
       </div>
       <div class="organization-grid">
-        ${region.departments.map((name, index) => `<div class="organization-item"><span>${String(index + 1).padStart(2, '0')}</span><strong>${escapeHtml(name)}</strong></div>`).join('')}
+        ${organizations.map((item, index) => `<a class="organization-item" href="./${escapeHtml(item.permanentUrl)}"><span>${String(index + 1).padStart(2, '0')}</span><strong>${escapeHtml(item.name)}</strong></a>`).join('')}
       </div>
       <p class="organization-note">完整目录：<a href="${safeUrl(region.organizationSource)}" target="_blank" rel="noopener noreferrer">${escapeHtml(region.organizationSource)} ↗</a></p>
     </section>
@@ -273,11 +391,11 @@ function methodView(region) {
   return `
     <section class="method-sheet" aria-labelledby="method-title">
       <div class="section-heading"><div><p>VERIFICATION METHOD</p><h2 id="method-title">核验与发布说明</h2></div></div>
-      <p class="method-lead">本批次只发布政府官网当前领导目录能够确认的姓名、现职、公开分工与来源链接。官网没有公开的分工保持“未确认”，不从新闻或百科补齐。</p>
+      <p class="method-lead">本批次只发布政府官网当前领导目录能够确认的姓名、现职、公开分工与来源链接。官网没有公开的字段明确标记“官方未发布”，不从新闻或百科补齐。</p>
       <div class="method-section"><span class="number">01 / SOURCE</span><div><h3>来源优先级</h3><p>先读取领导总目录，再进入每位人物官方页面核对“现任”句与分工。搜索引擎只用于发现链接，不作为事实证据。</p></div></div>
       <div class="method-section"><span class="number">02 / CURRENT</span><div><h3>现任状态</h3><p>“已核对”表示访问日期时官网目录和人物页一致。它不是永久任职证明；后续更新需要重新抓取并比较。</p></div></div>
-      <div class="method-section"><span class="number">03 / MISSING</span><div><h3>缺失不补造</h3><p>济南续明以及烟台张明康、谢鹏飞、刘海彬的公开分工在本次核验中无法确认，因此人物公档明确显示缺失状态。</p></div></div>
-      <div class="method-section"><span class="number">04 / MEDIA</span><div><h3>照片与权利</h3><p>43 张照片均下载自官方人物页并记录原图 URL、尺寸与 SHA-256。<span class="warning">来源可追溯不等于已取得再利用许可，正式公开发布前仍需完成权利审查。</span></p></div></div>
+      <div class="method-section"><span class="number">03 / MISSING</span><div><h3>缺失不补造</h3><p>人物页没有分工或独立显示职务时，字段值保持为空并标记“官方未发布”；来源打不开时则标记“来源暂不可用”，两者不混用。</p></div></div>
+      <div class="method-section"><span class="number">04 / MEDIA</span><div><h3>媒体与权利</h3><p>公开站只发布 43 张自制姓名档案图，不重新发布尚未完成复用权利审查的政府官网人物照片，也不使用 AI 生成真人肖像。</p></div></div>
       <div class="method-section"><span class="number">05 / IDENTITY</span><div><h3>项目独立性</h3><p>“公档”是独立信息整理项目，不使用国徽、政府标识或仿官方印章，也不提供政务服务。</p></div></div>
       ${region.id === 'all' ? '' : `<p class="organization-note">当前卷说明：${escapeHtml(region.sourceNote)} ${escapeHtml(region.transportNote)}</p>`}
     </section>`;
@@ -286,6 +404,13 @@ function methodView(region) {
 function renderRoute() {
   if (!archiveData) return;
   const route = routeFromHash();
+  query = route.query;
+  role = route.role;
+  level = route.level;
+  organizationSystem = route.organizationSystem;
+  evidenceStatus = route.evidenceStatus;
+  workStatus = route.workStatus;
+  verifiedAfter = route.verifiedAfter;
   const region = regionContext(route.region);
   const peopleCount = filterPeople(archiveData, { jurisdictionId: route.region }).length;
 
@@ -325,38 +450,192 @@ function bindContentEvents(route) {
 
   const search = archiveContent.querySelector('#record-search');
   const roleSelect = archiveContent.querySelector('#role-filter');
-  const applySearch = () => {
-    query = search?.value.trim() ?? '';
-    renderRoute();
-    archiveContent.querySelector('#record-search')?.focus();
-  };
-  search?.addEventListener('input', () => {
-    query = search.value.trim();
-    renderRoute();
+  const levelSelect = archiveContent.querySelector('#level-filter');
+  const systemSelect = archiveContent.querySelector('#organization-system-filter');
+  const statusSelect = archiveContent.querySelector('#evidence-status-filter');
+  const workStatusSelect = archiveContent.querySelector('#work-status-filter');
+  const afterInput = archiveContent.querySelector('#verified-after-filter');
+  const applySearch = (replace = true) => {
+    const nextQuery = search?.value.trim() ?? '';
+    updateRoute({ query: nextQuery, person: null }, replace);
     const replacement = archiveContent.querySelector('#record-search');
     replacement?.focus();
-    replacement?.setSelectionRange(query.length, query.length);
-  });
+    replacement?.setSelectionRange(nextQuery.length, nextQuery.length);
+  };
+  search?.addEventListener('input', () => applySearch(true));
   search?.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter') return;
     event.preventDefault();
-    const matches = filterPeople(archiveData, { jurisdictionId: route.region, query: search.value.trim(), role });
+    const nextQuery = search.value.trim();
+    const matches = filterPeople(archiveData, {
+      jurisdictionId: route.region,
+      query: nextQuery,
+      role,
+      level,
+      organizationSystem,
+      evidenceStatus,
+      workStatus,
+      verifiedAfter,
+    });
     if (matches.length === 1) {
       lastDialogTrigger = search;
-      updateRoute({ person: matches[0].id });
-    } else applySearch();
+      updateRoute({ query: nextQuery, person: matches[0].id });
+    } else applySearch(false);
   });
-  archiveContent.querySelector('.search-submit')?.addEventListener('click', applySearch);
-  roleSelect?.addEventListener('change', () => {
-    role = roleSelect.value;
-    renderRoute();
-  });
+  archiveContent.querySelector('.search-submit')?.addEventListener('click', () => applySearch(false));
+  roleSelect?.addEventListener('change', () => updateRoute({ role: roleSelect.value, person: null }));
+  levelSelect?.addEventListener('change', () => updateRoute({ level: levelSelect.value, person: null }));
+  systemSelect?.addEventListener('change', () => updateRoute({ organizationSystem: systemSelect.value, person: null }));
+  statusSelect?.addEventListener('change', () => updateRoute({ evidenceStatus: statusSelect.value, person: null }));
+  workStatusSelect?.addEventListener('change', () => updateRoute({ workStatus: workStatusSelect.value, person: null }));
+  afterInput?.addEventListener('change', () => updateRoute({ verifiedAfter: afterInput.value, person: null }));
   archiveContent.querySelector('[data-action="clear-search"]')?.addEventListener('click', () => {
-    query = '';
-    role = 'all';
-    renderRoute();
+    updateRoute({
+      query: '',
+      role: 'all',
+      level: 'all',
+      organizationSystem: 'all',
+      evidenceStatus: 'all',
+      workStatus: 'all',
+      verifiedAfter: '',
+      person: null,
+    }, true);
     archiveContent.querySelector('#record-search')?.focus();
   });
+  archiveContent.querySelectorAll('[data-clear-filter]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const defaults = {
+        query: '',
+        role: 'all',
+        level: 'all',
+        organizationSystem: 'all',
+        evidenceStatus: 'all',
+        workStatus: 'all',
+        verifiedAfter: '',
+      };
+      updateRoute({ [button.dataset.clearFilter]: defaults[button.dataset.clearFilter], person: null }, true);
+    });
+  });
+}
+
+function fieldEvidenceBlock(person, key, label, value) {
+  const evidence = person.fieldEvidence?.[key];
+  const status = evidence?.status ?? 'stale-review-required';
+  const state = getEvidenceState(status);
+  const displayValue = value || (status === 'not-published' ? '官方页面未发布该字段' : '当前没有可发布内容');
+  const facts = evidenceFacts(evidence);
+  return `<section class="dossier-block field-evidence">
+    <div class="field-heading"><h3>${escapeHtml(label)}</h3><span class="status-pill status-${escapeHtml(status)}">${escapeHtml(state.label)}</span></div>
+    <p>${escapeHtml(displayValue)}</p>
+    <details class="evidence-drawer">
+      <summary>查看字段证据</summary>
+      <p class="evidence-status-note">${escapeHtml(state.note)}</p>
+      <dl>
+        ${facts.map((fact) => `<div><dt>${escapeHtml(fact.label)}</dt><dd>${fact.kind === 'url' && fact.value ? `<a href="${safeUrl(fact.value)}" target="_blank" rel="noopener noreferrer">打开官方来源 ↗</a>` : escapeHtml(fact.value ?? '未记录')}</dd></div>`).join('')}
+      </dl>
+      ${evidence?.note ? `<p class="evidence-note">${escapeHtml(evidence.note)}</p>` : ''}
+    </details>
+  </section>`;
+}
+
+function profileSupplementBlock(person) {
+  const supplement = person.profileSupplement;
+  if (!supplement) return '';
+  const basic = supplement.basic;
+  const retirement = supplement.retirementProjection;
+  const cadre = supplement.cadreLevelAnalysis;
+  return `
+    <section class="dossier-supplement" aria-label="人物简历与分析">
+      <section class="dossier-block">
+        <div class="field-heading"><h3>基本信息与年龄</h3><span class="status-pill status-verified">公开事实</span></div>
+        <dl class="profile-facts">
+          <div><dt>出生年月</dt><dd>${escapeHtml(basic.birthMonth)}</dd></div>
+          <div><dt>具体年龄</dt><dd><strong>${escapeHtml(basic.ageYears)}周岁</strong><small>截至 ${escapeHtml(basic.ageAsOf)}</small></dd></div>
+          <div><dt>籍贯</dt><dd>${escapeHtml(basic.birthplace)}</dd></div>
+          <div><dt>学历学位</dt><dd>${escapeHtml(basic.education)}</dd></div>
+          <div><dt>入党时间</dt><dd>${escapeHtml(basic.joinedParty)}</dd></div>
+          <div><dt>参加工作</dt><dd>${escapeHtml(basic.careerStart)}</dd></div>
+        </dl>
+        <p class="profile-boundary">${escapeHtml(basic.agePrecisionNote)}</p>
+      </section>
+      <section class="dossier-block">
+        <div class="field-heading"><h3>完整履历与年龄—干部层级</h3><div class="status-group"><span class="status-pill status-verified">公开事实</span><span class="status-pill status-stale-review-required">岗位推定</span></div></div>
+        <p class="resume-summary">${escapeHtml(supplement.resume.summary)}</p>
+        <div class="benchmark-note">
+          <div class="benchmark-heading"><strong>${escapeHtml(cadre.fastestBenchmark.label)}</strong><span class="status-pill status-stale-review-required">参考测算</span></div>
+          <p>${escapeHtml(cadre.fastestBenchmark.basis)}</p>
+          <small>${escapeHtml(cadre.fastestBenchmark.referenceAges)}</small>
+        </div>
+        <details class="resume-drawer" open>
+          <summary>查看完整履历、层级变化及年龄差距</summary>
+          <ol class="career-timeline combined-career-timeline">
+            ${supplement.resume.entries.map((entry) => `<li>
+              <div class="career-meta"><time>${escapeHtml(entry.period)}</time><strong>${escapeHtml(entry.ageAtStart)}</strong></div>
+              <div class="career-detail">
+                <strong class="career-position">${escapeHtml(entry.position)}</strong>
+                ${entry.note ? `<small>${escapeHtml(entry.note)}</small>` : ''}
+                <dl class="career-level-analysis">
+                  <div><dt>干部层级</dt><dd>${escapeHtml(entry.cadreLevel)}</dd></div>
+                  <div><dt>层级变化</dt><dd>${escapeHtml(entry.levelChange)}</dd></div>
+                  <div><dt>与理论最短任职年限参考比较</dt><dd>${escapeHtml(entry.fastestComparison)}</dd></div>
+                </dl>
+              </div>
+            </li>`).join('')}
+          </ol>
+        </details>
+        <p class="analysis-warning">${escapeHtml(cadre.fastestBenchmark.notice)}</p>
+        <p class="profile-boundary">年龄按各段履历起始月份计算；干部层级为依据公开岗位作出的对应判断。</p>
+        <p class="profile-boundary">履历依据公开简历和官方任免信息整理。</p>
+      </section>
+      <section class="dossier-block">
+        <div class="field-heading"><h3>履历结构与年龄分析</h3><span class="status-pill status-stale-review-required">岗位推定</span></div>
+        <div class="career-phase-grid">
+          ${supplement.resume.phaseAnalysis.map((phase) => `<article>
+            <header><span>${escapeHtml(phase.period)}</span><strong>${escapeHtml(phase.ageRange)}</strong></header>
+            <h4>${escapeHtml(phase.title)}</h4>
+            <dl>
+              <div><dt>阶段历时</dt><dd>${escapeHtml(phase.duration)}</dd></div>
+              <div><dt>履历路径</dt><dd>${escapeHtml(phase.path)}</dd></div>
+              <div><dt>层级路径</dt><dd>${escapeHtml(phase.levelPath)}</dd></div>
+            </dl>
+            <p>${escapeHtml(phase.ageAnalysis)}</p>
+          </article>`).join('')}
+        </div>
+        <ul class="analysis-points phase-summary">
+          ${supplement.resume.phaseSummary.map((point) => `<li>${escapeHtml(point)}</li>`).join('')}
+        </ul>
+      </section>
+      <section class="dossier-block">
+        <div class="field-heading"><h3>退休时间情景测算</h3><span class="status-pill status-stale-review-required">参考测算</span></div>
+        <div class="projection-grid">
+          <article>
+            <span>${escapeHtml(retirement.legalScenario.label)}</span>
+            <strong>${escapeHtml(retirement.legalScenario.countdown)}</strong>
+            <p>${escapeHtml(retirement.legalScenario.targetMonth)} · ${escapeHtml(retirement.legalScenario.targetAge)}</p>
+            <small>${escapeHtml(retirement.legalScenario.basis)}</small>
+          </article>
+          <article>
+            <span>${escapeHtml(retirement.leadershipExitScenario.label)}</span>
+            <strong>${escapeHtml(retirement.leadershipExitScenario.countdown)}</strong>
+            <p>${escapeHtml(retirement.leadershipExitScenario.targetMonth)} · ${escapeHtml(retirement.leadershipExitScenario.targetAge)}</p>
+            <small>${escapeHtml(retirement.leadershipExitScenario.basis)}</small>
+          </article>
+        </div>
+        <p class="analysis-warning">${escapeHtml(retirement.notice)}</p>
+        <p class="profile-boundary">政策依据：${escapeHtml(retirement.policyTitle)}</p>
+      </section>
+      <section class="dossier-block">
+        <div class="field-heading"><h3>层级结论与提拔年龄分析</h3><span class="status-pill status-stale-review-required">岗位推定</span></div>
+        <div class="analysis-heading"><strong>${escapeHtml(cadre.headline)}</strong><span>${escapeHtml(cadre.status)}</span></div>
+        <p>${escapeHtml(cadre.summary)}</p>
+        <ul class="analysis-points">${cadre.points.map((point) => `<li>${escapeHtml(point)}</li>`).join('')}</ul>
+        <div class="promotion-age-analysis">
+          <h4>按干部提拔年龄限制分析</h4>
+          <p>${escapeHtml(cadre.promotionAgeAnalysis.conclusion)}</p>
+          <ol>${cadre.promotionAgeAnalysis.rules.map((rule) => `<li>${escapeHtml(rule)}</li>`).join('')}</ol>
+        </div>
+      </section>
+    </section>`;
 }
 
 function openDossier(personId, updateHash = true) {
@@ -366,22 +645,26 @@ function openDossier(personId, updateHash = true) {
   dialogContent.innerHTML = `
     <article class="dossier-grid">
       <div class="dossier-photo">
-        <img src="${escapeHtml(person.photoLocal)}" alt="${escapeHtml(person.name)}姓名档案占位图" width="400" height="500" />
-        <p class="photo-credit">公开版本暂不展示官网人物照片；原图来源与哈希已在本地完成核验，待复用权利审查后再决定是否发布。</p>
+        <img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.photoAlt ?? `${person.name}姓名档案图`)}" width="400" height="500" />
+        <p class="photo-credit">${escapeHtml(person.photoCredit ?? '本站使用自制姓名档案图，不是人物肖像。')}<br />资料核验日期 ${escapeHtml(archiveData.meta.retrievedAt)}。</p>
       </div>
       <div class="dossier-copy">
         <p class="record-overline">PERSON DOSSIER · ${escapeHtml(jurisdiction.archiveNo)}</p>
         <h2 id="dossier-title">${escapeHtml(person.name)}</h2>
         <p class="role">${escapeHtml(jurisdiction.name)} · ${escapeHtml(person.role)}</p>
-        <section class="dossier-block"><h3>官网当前现职</h3><p>${escapeHtml(person.current)}</p></section>
-        <section class="dossier-block"><h3>公开工作分工</h3>${person.work ? `<p>${escapeHtml(person.work)}</p>` : '<p class="missing-field">本次核验无法从官网当前人物页确认独立分工文字，因此不补写。</p>'}</section>
+        ${profileSupplementBlock(person)}
+        ${fieldEvidenceBlock(person, 'directoryCategory', '官方目录类别', person.fieldValues?.directoryCategory)}
+        ${fieldEvidenceBlock(person, 'displayedTitle', '人物页显示职务', person.fieldValues?.displayedTitle)}
+        ${fieldEvidenceBlock(person, 'currentOfficeText', '官网当前现职原文', person.fieldValues?.currentOfficeText)}
+        ${fieldEvidenceBlock(person, 'work', '公开工作分工', person.fieldValues?.work)}
         <div class="evidence-box">
-          <div class="state"><span class="legend-mark verified" aria-hidden="true"></span>在线来源已核对</div>
+          <div class="state"><span class="legend-mark verified" aria-hidden="true"></span>${person.sourceHealth === 'reachable' ? '在线来源可访问' : '来源访问状态需注意'}</div>
           <p>页面标题：${escapeHtml(person.sourceTitle)}</p>
-          <p>${escapeHtml(person.sourcePage)}</p>
+          <p>核验时间：${escapeHtml(person.verifiedAt)}</p>
           <a href="${safeUrl(person.sourcePage)}" target="_blank" rel="noopener noreferrer">打开政府官网原页 ↗</a>
         </div>
-        <p class="rights-note">照片来源可追溯，但正式公开发布前仍需完成图片复用权利审查。本页不是政府任免证明。</p>
+        <div class="record-actions"><a class="permanent-link prominent" href="./${escapeHtml(person.permanentUrl)}">打开人物永久页</a></div>
+        <p class="rights-note">${escapeHtml(person.mediaRightsNote)} 本页不是政府任免证明；退休时间和干部层级分析不属于官方任免结论。</p>
       </div>
     </article>`;
 
@@ -416,7 +699,7 @@ async function init() {
     const response = await fetch('./data.json', { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     archiveData = await response.json();
-    if (!location.hash) history.replaceState(null, '', '#region=state&view=leaders');
+    if (!location.hash) history.replaceState(null, '', '#region=all&view=leaders');
     renderRoute();
   } catch (error) {
     console.error('公档数据读取失败', error);

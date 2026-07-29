@@ -1,0 +1,4000 @@
+{
+  "meta": {
+    "title": "公档·公开履历档案",
+    "edition": "青岛样板 V1 · 2026-07",
+    "scope": "国务院、山东省人民政府及青岛市、济南市、烟台市人民政府现任领导",
+    "notice": "本项目为独立公共信息整理，不是政府官方网站。当前仅为首批试录，不代表完整覆盖。",
+    "retrievedAt": "2026-07-24T11:51:07+08:00",
+    "modelVersion": 1
+  },
+  "jurisdictions": [
+    {
+      "id": "state",
+      "name": "国家",
+      "fullName": "中华人民共和国国务院",
+      "level": "国家级",
+      "parentId": null,
+      "archiveNo": "GD-GJ-2026-001",
+      "directoryEvidenceId": "evidence-state-directory-20260724",
+      "organizationSourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "transportNote": "官方来源使用 HTTPS。"
+    },
+    {
+      "id": "shandong",
+      "name": "山东省",
+      "fullName": "山东省人民政府",
+      "level": "省级",
+      "parentId": "state",
+      "archiveNo": "GD-SD-2026-001",
+      "directoryEvidenceId": "evidence-shandong-directory-20260724",
+      "organizationSourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "transportNote": "山东官网在本次环境通过 HTTP 发布，已标记不安全传输风险。"
+    },
+    {
+      "id": "qingdao",
+      "name": "青岛市",
+      "fullName": "青岛市人民政府",
+      "level": "地级市",
+      "parentId": "shandong",
+      "archiveNo": "GD-SD-QD-2026-001",
+      "directoryEvidenceId": "evidence-qingdao-directory-20260724",
+      "organizationSourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "transportNote": "青岛官网 HTTPS 会重定向至 HTTP，按官网源码实际地址保留。"
+    },
+    {
+      "id": "jinan",
+      "name": "济南市",
+      "fullName": "济南市人民政府",
+      "level": "地级市",
+      "parentId": "shandong",
+      "archiveNo": "GD-SD-JN-2026-001",
+      "directoryEvidenceId": "evidence-jinan-directory-20260724",
+      "organizationSourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "transportNote": "官方来源使用 HTTPS。"
+    },
+    {
+      "id": "yantai",
+      "name": "烟台市",
+      "fullName": "烟台市人民政府",
+      "level": "地级市",
+      "parentId": "shandong",
+      "archiveNo": "GD-SD-YT-2026-001",
+      "directoryEvidenceId": "evidence-yantai-directory-20260724",
+      "organizationSourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "transportNote": "官方来源使用 HTTPS。"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-state-government",
+      "jurisdictionId": "state",
+      "parentOrganizationId": null,
+      "name": "中华人民共和国国务院",
+      "type": "government",
+      "coverageStatus": "verified-root",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-e74828a7bd",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "外交部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-8de0a9df5a",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "国家发展和改革委员会",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-4298619708",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "教育部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-bfaee19ed7",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "科学技术部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-fe9703e2df",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "工业和信息化部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-a59b510535",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "公安部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-4f04061b56",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "民政部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-cf9f94cab0",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "司法部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-88199b8640",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "财政部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-c85f12a442",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "自然资源部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-b800db110d",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "生态环境部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-state-dept-d4b80a9ddc",
+      "jurisdictionId": "state",
+      "parentOrganizationId": "org-state-government",
+      "name": "农业农村部",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.gov.cn/gwyzzjg/",
+      "evidenceIds": [
+        "evidence-state-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": null,
+      "name": "山东省人民政府",
+      "type": "government",
+      "coverageStatus": "verified-root",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-54c64e6a18",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省人民政府办公厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-081b8a47cf",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省发展和改革委员会",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-9020e84589",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省教育厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-60a69fec6d",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省科学技术厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-470fb3cb17",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省工业和信息化厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-7db75d353a",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省公安厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-31e61e406a",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省民政厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-ac617945da",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省司法厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-8956930328",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省财政厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-6ee4cc45e2",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省自然资源厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-a433170473",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省生态环境厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-shandong-dept-1dfa55d3b9",
+      "jurisdictionId": "shandong",
+      "parentOrganizationId": "org-shandong-government",
+      "name": "山东省农业农村厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "evidenceIds": [
+        "evidence-shandong-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": null,
+      "name": "青岛市人民政府",
+      "type": "government",
+      "coverageStatus": "verified-root",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-b4b10a1ff7",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市人民政府办公厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-a5f01b9c02",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市发展和改革委员会",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-b9f643ff4f",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市教育局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-c3f95da0ac",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市科学技术局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-a685753892",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市工业和信息化局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-e33046e4d2",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市公安局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-ef4e7b72ca",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市民政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-41204ef0a2",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市司法局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-f069b6581f",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市财政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-71639b04c4",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市人力资源和社会保障局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-e5e152c2af",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市自然资源和规划局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-qingdao-dept-43a89d2031",
+      "jurisdictionId": "qingdao",
+      "parentOrganizationId": "org-qingdao-government",
+      "name": "青岛市生态环境局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "evidenceIds": [
+        "evidence-qingdao-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": null,
+      "name": "济南市人民政府",
+      "type": "government",
+      "coverageStatus": "verified-root",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-f2789d34dc",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市人民政府办公厅",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-8ef72c0926",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市发展和改革委员会",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-001a8438b2",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市教育局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-7d9c1284b7",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市科学技术局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-2772f1c575",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市工业和信息化局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-7f57e283c4",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市公安局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-300ca0628e",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市民政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-97237a3a7b",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市司法局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-9e18649bdb",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市财政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-9f50b53b6c",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市人力资源和社会保障局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-3021afdeac",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市自然资源和规划局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-jinan-dept-d606584380",
+      "jurisdictionId": "jinan",
+      "parentOrganizationId": "org-jinan-government",
+      "name": "济南市生态环境局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "evidenceIds": [
+        "evidence-jinan-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": null,
+      "name": "烟台市人民政府",
+      "type": "government",
+      "coverageStatus": "verified-root",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-535531c8c0",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市政府办公室",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-bd0b6c0432",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市发展改革委",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-d08afb0399",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市教育局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-d03c1c1049",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市科技局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-684ea7231b",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市工业和信息化局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-3f3b4f2d8f",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市民政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-b902869ff2",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市公安局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-83cd946294",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市司法局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-88727f263b",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市财政局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-457d319014",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市人力资源社会保障局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-acf0d815c4",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市自然资源和规划局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    },
+    {
+      "id": "org-yantai-dept-95f451aea7",
+      "jurisdictionId": "yantai",
+      "parentOrganizationId": "org-yantai-government",
+      "name": "市生态环境局",
+      "type": "representative-department",
+      "coverageStatus": "representative-not-complete",
+      "sourceUrl": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "evidenceIds": [
+        "evidence-yantai-organizations-20260724"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "state-li-qiang",
+      "name": "李强",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-ding-xuexiang",
+      "name": "丁薛祥",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-he-lifeng",
+      "name": "何立峰",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-zhang-guoqing",
+      "name": "张国清",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-liu-guozhong",
+      "name": "刘国中",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-wang-xiaohong",
+      "name": "王小洪",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-wu-zhenglong",
+      "name": "吴政隆",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "state-shen-yiqin",
+      "name": "谌贻琴",
+      "jurisdictionId": "state",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-zhou-naixiang",
+      "name": "周乃翔",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-zhang-haibo",
+      "name": "张海波",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-chen-ping",
+      "name": "陈平",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-wang-guiying",
+      "name": "王桂英",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-wen-nuan",
+      "name": "温暖",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-li-xiaolong",
+      "name": "李晓龙",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-sun-ximin",
+      "name": "孙喜民",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-yan-jianbo",
+      "name": "闫剑波",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-xia-fengjian",
+      "name": "夏凤俭",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "sd-xu-wen",
+      "name": "徐闻",
+      "jurisdictionId": "shandong",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-ren-gang",
+      "name": "任刚",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-han-yaodong",
+      "name": "韩耀东",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-zhao-shengcun",
+      "name": "赵胜村",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-zhao-yan",
+      "name": "赵燕",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-yu-ruibo",
+      "name": "于瑞波",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-gao-jian",
+      "name": "高健",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-bian-cheng",
+      "name": "卞成",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "qd-li-hucheng",
+      "name": "李虎成",
+      "jurisdictionId": "qingdao",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-yu-haitian",
+      "name": "于海田",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-lu-tao",
+      "name": "吕涛",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-ren-qinghu",
+      "name": "任庆虎",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-wang-maozhen",
+      "name": "王茂祯",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-yang-li",
+      "name": "杨丽",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-ren-guangfeng",
+      "name": "任广锋",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-ma-zhiyong",
+      "name": "马志勇",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "jn-xu-ming",
+      "name": "续明",
+      "jurisdictionId": "jinan",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-zhang-mingkang",
+      "name": "张明康",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-shen-jian",
+      "name": "沈健",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-li-jintao",
+      "name": "李金涛",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-sui-zilin",
+      "name": "隋子林",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-zhang-tao",
+      "name": "张涛",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-xie-pengfei",
+      "name": "谢鹏飞",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-lin-yutao",
+      "name": "林钰涛",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-liu-haibin",
+      "name": "刘海彬",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    },
+    {
+      "id": "yt-zhao-xiaofeng",
+      "name": "赵晓峰",
+      "jurisdictionId": "yantai",
+      "publicMediaPolicy": "generated-name-card"
+    }
+  ],
+  "positions": [
+    {
+      "id": "position-state-0ef0bb2a53",
+      "jurisdictionId": "state",
+      "organizationId": "org-state-government",
+      "title": "总理",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-state-91e38a6d06",
+      "jurisdictionId": "state",
+      "organizationId": "org-state-government",
+      "title": "副总理",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-state-c382933203",
+      "jurisdictionId": "state",
+      "organizationId": "org-state-government",
+      "title": "国务委员",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-shandong-9afb3bc6cd",
+      "jurisdictionId": "shandong",
+      "organizationId": "org-shandong-government",
+      "title": "省长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-shandong-32860b21e2",
+      "jurisdictionId": "shandong",
+      "organizationId": "org-shandong-government",
+      "title": "副省长",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-shandong-51fe1c3f79",
+      "jurisdictionId": "shandong",
+      "organizationId": "org-shandong-government",
+      "title": "秘书长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-qingdao-39a16bcf2e",
+      "jurisdictionId": "qingdao",
+      "organizationId": "org-qingdao-government",
+      "title": "市长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-qingdao-e0f16b52af",
+      "jurisdictionId": "qingdao",
+      "organizationId": "org-qingdao-government",
+      "title": "副市长",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-qingdao-51fe1c3f79",
+      "jurisdictionId": "qingdao",
+      "organizationId": "org-qingdao-government",
+      "title": "秘书长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-jinan-39a16bcf2e",
+      "jurisdictionId": "jinan",
+      "organizationId": "org-jinan-government",
+      "title": "市长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-jinan-e0f16b52af",
+      "jurisdictionId": "jinan",
+      "organizationId": "org-jinan-government",
+      "title": "副市长",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-jinan-51fe1c3f79",
+      "jurisdictionId": "jinan",
+      "organizationId": "org-jinan-government",
+      "title": "秘书长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-yantai-39a16bcf2e",
+      "jurisdictionId": "yantai",
+      "organizationId": "org-yantai-government",
+      "title": "市长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-yantai-e0f16b52af",
+      "jurisdictionId": "yantai",
+      "organizationId": "org-yantai-government",
+      "title": "副市长",
+      "allowsMultipleCurrentHolders": true
+    },
+    {
+      "id": "position-yantai-51fe1c3f79",
+      "jurisdictionId": "yantai",
+      "organizationId": "org-yantai-government",
+      "title": "秘书长",
+      "allowsMultipleCurrentHolders": false
+    },
+    {
+      "id": "position-state-51fe1c3f79",
+      "jurisdictionId": "state",
+      "organizationId": "org-state-government",
+      "title": "秘书长",
+      "allowsMultipleCurrentHolders": false
+    }
+  ],
+  "tenures": [
+    {
+      "id": "tenure-state-li-qiang-current",
+      "personId": "state-li-qiang",
+      "positionId": "position-state-0ef0bb2a53",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 0,
+      "directoryCategory": "总理",
+      "directoryLabel": "李强",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746205.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "总理",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-li-qiang-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央政治局常委，国务院总理、党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-state-li-qiang-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-li-qiang-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-li-qiang-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-ding-xuexiang-current",
+      "personId": "state-ding-xuexiang",
+      "positionId": "position-state-91e38a6d06",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 1,
+      "directoryCategory": "副总理",
+      "directoryLabel": "丁薛祥",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746378.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "副总理",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-ding-xuexiang-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央政治局常委，国务院副总理、党组副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-state-ding-xuexiang-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-ding-xuexiang-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-ding-xuexiang-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-he-lifeng-current",
+      "personId": "state-he-lifeng",
+      "positionId": "position-state-91e38a6d06",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 2,
+      "directoryCategory": "副总理",
+      "directoryLabel": "何立峰",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746379.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "副总理",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-he-lifeng-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央政治局委员，国务院副总理、党组成员，中央财经委员会办公室主任。",
+          "status": "verified",
+          "evidenceId": "evidence-state-he-lifeng-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-he-lifeng-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-he-lifeng-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-zhang-guoqing-current",
+      "personId": "state-zhang-guoqing",
+      "positionId": "position-state-91e38a6d06",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 3,
+      "directoryCategory": "副总理",
+      "directoryLabel": "张国清",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746381.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "副总理",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-zhang-guoqing-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央政治局委员，国务院副总理、党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-state-zhang-guoqing-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-zhang-guoqing-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-zhang-guoqing-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-liu-guozhong-current",
+      "personId": "state-liu-guozhong",
+      "positionId": "position-state-91e38a6d06",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 4,
+      "directoryCategory": "副总理",
+      "directoryLabel": "刘国中",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746382.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "副总理",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-liu-guozhong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央政治局委员，国务院副总理、党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-state-liu-guozhong-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-liu-guozhong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-liu-guozhong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-wang-xiaohong-current",
+      "personId": "state-wang-xiaohong",
+      "positionId": "position-state-c382933203",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 5,
+      "directoryCategory": "国务委员",
+      "directoryLabel": "王小洪",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746384.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "国务委员",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wang-xiaohong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央书记处书记，国务委员、国务院党组成员，公安部部长、党委书记，中央政法委员会副书记，总警监。",
+          "status": "verified",
+          "evidenceId": "evidence-state-wang-xiaohong-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wang-xiaohong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-wang-xiaohong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-wu-zhenglong-current",
+      "personId": "state-wu-zhenglong",
+      "positionId": "position-state-c382933203",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 6,
+      "directoryCategory": "国务委员",
+      "directoryLabel": "吴政隆",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746397.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "国务委员",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央委员，国务委员、国务院党组成员，国务院秘书长、机关党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-wu-zhenglong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-shen-yiqin-current",
+      "personId": "state-shen-yiqin",
+      "positionId": "position-state-c382933203",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 7,
+      "directoryCategory": "国务委员",
+      "directoryLabel": "谌贻琴",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746395.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "国务委员",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-shen-yiqin-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央委员，国务委员、国务院党组成员，中华全国妇女联合会主席。",
+          "status": "verified",
+          "evidenceId": "evidence-state-shen-yiqin-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-shen-yiqin-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-shen-yiqin-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-zhou-naixiang-current",
+      "personId": "sd-zhou-naixiang",
+      "positionId": "position-shandong-9afb3bc6cd",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 0,
+      "directoryCategory": "省长",
+      "directoryLabel": "周乃翔",
+      "displayedTitle": "省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col219045/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhou-naixiang-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任二十届中央委员，山东省委副书记，省长、省政府党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhou-naixiang-profile-20260724"
+        },
+        "work": {
+          "value": "主持省政府全面工作，负责审计方面的工作。\n分管省审计厅。\n联系审计署驻济南特派员办事处。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhou-naixiang-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-zhou-naixiang-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-zhang-haibo-current",
+      "personId": "sd-zhang-haibo",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 1,
+      "directoryCategory": "副省长",
+      "directoryLabel": "张海波",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col345372/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhang-haibo-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省委常委，副省长、省政府党组副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhang-haibo-profile-20260724"
+        },
+        "work": {
+          "value": "负责省政府常务工作，负责省政府机关、发展改革、财税、金融、安全生产、应急管理、统计、国防动员、发展战略研究、政务公开等方面的工作。\n分管省政府办公厅、省发展和改革委员会、省财政厅、省应急管理厅、省统计局、省国防动员办公室、省政府研究室。\n联系省政府新闻办公室、省地方金融管理局，省公共资源交易中心，中国人民银行山东省分行、国家金融监督管理总局山东监管局、国家金融监督管理总局青岛监管局、中国证券监督管理委员会山东监管局、中国证券监督管理委员会青岛监管局、国家税务总局山东省税务局、省地震局、国家粮食和物资储备局山东局、财政部山东监管局、国家矿山安全监察局山东局、国家统计局山东调查总队、国家能源局山东监管办公室、中储粮总公司山东分公司，省消防救援局，驻鲁银行、保险、证券、资产管理机构。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-zhang-haibo-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-zhang-haibo-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-chen-ping-current",
+      "personId": "sd-chen-ping",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 2,
+      "directoryCategory": "副省长",
+      "directoryLabel": "陈　平",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col317092/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-chen-ping-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-chen-ping-profile-20260724"
+        },
+        "work": {
+          "value": "负责水利、农业农村、乡村振兴、卫生健康、医疗保障等方面的工作。\n分管省水利厅、省农业农村厅、省卫生健康委员会、省医疗保障局。\n联系省总工会、共青团山东省委员会、省妇女联合会、各民主党派，省民族宗教事务委员会，省农业科学院、省供销合作社联合社、省红十字会，省气象局、黄河水利委员会山东河务局。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-chen-ping-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-chen-ping-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-wang-guiying-current",
+      "personId": "sd-wang-guiying",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 3,
+      "directoryCategory": "副省长",
+      "directoryLabel": "王桂英",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col317095/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wang-guiying-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、致公党山东省委主委。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wang-guiying-profile-20260724"
+        },
+        "work": {
+          "value": "负责民政、市场监管、广播电视、体育等方面的工作。\n分管省民政厅、省市场监督管理局、省广播电视局、省体育局。\n联系省残疾人联合会、山东广播电视台。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wang-guiying-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-wang-guiying-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-wen-nuan-current",
+      "personId": "sd-wen-nuan",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 4,
+      "directoryCategory": "副省长",
+      "directoryLabel": "温　暖",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col350067/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wen-nuan-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wen-nuan-profile-20260724"
+        },
+        "work": {
+          "value": "负责生态环境、商务、文化和旅游、口岸、打私等方面的工作。\n分管省生态环境厅、省商务厅、省文化和旅游厅。\n联系地方史志工作，大众报业集团，省文学艺术界联合会、省作家协会、省社会科学界联合会、中国国际贸易促进委员会山东省委员会、省工商业联合会，山东社会科学院，青岛海关、济南海关。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-wen-nuan-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-wen-nuan-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-li-xiaolong-current",
+      "personId": "sd-li-xiaolong",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 5,
+      "directoryCategory": "副省长",
+      "directoryLabel": "李晓龙",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col364479/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-li-xiaolong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-li-xiaolong-profile-20260724"
+        },
+        "work": {
+          "value": "负责自然资源、住房城乡建设、交通运输等方面的工作。\n分管省自然资源厅、省住房和城乡建设厅、省交通运输厅。\n联系省地质矿产勘查开发局、省煤田地质局，中国冶金地质总局山东局、国家自然资源督察济南局、自然资源部北海局、中国民航山东安全监督管理局、省邮政管理局、中国邮政集团公司山东省分公司、山东海事局、中国铁路济南局集团有限公司。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-li-xiaolong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-li-xiaolong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-sun-ximin-current",
+      "personId": "sd-sun-ximin",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 6,
+      "directoryCategory": "副省长",
+      "directoryLabel": "孙喜民",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col356238/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-sun-ximin-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-sun-ximin-profile-20260724"
+        },
+        "work": {
+          "value": "负责工业和信息化、国有资产管理、大数据等方面的工作。\n分管省工业和信息化厅、省政府国有资产监督管理委员会、省大数据局。\n联系省政府侨务办公室、省政府外事办公室、省政府台湾事务办公室、省政府港澳事务办公室，省归国华侨联合会，省通信管理局、省烟草专卖局、胜利石油管理局有限公司、齐鲁石化公司、中铁十四局集团有限公司、中铁十局集团有限公司，驻鲁电力、烟草、通信、成品油销售等企业。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-sun-ximin-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-sun-ximin-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-yan-jianbo-current",
+      "personId": "sd-yan-jianbo",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 7,
+      "directoryCategory": "副省长",
+      "directoryLabel": "闫剑波",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col366179/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-yan-jianbo-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-yan-jianbo-profile-20260724"
+        },
+        "work": {
+          "value": "负责教育、科技、人力资源社会保障等方面的工作。\n分管省教育厅、省科学技术厅、省人力资源和社会保障厅。\n联系省科学技术协会，省海洋科学研究院，山东大学、中国海洋大学、中国石油大学（华东）。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-yan-jianbo-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-yan-jianbo-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-xia-fengjian-current",
+      "personId": "sd-xia-fengjian",
+      "positionId": "position-shandong-32860b21e2",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 8,
+      "directoryCategory": "副省长",
+      "directoryLabel": "夏凤俭",
+      "displayedTitle": "副省长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col367778/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副省长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-xia-fengjian-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任山东省副省长、省政府党组成员，省委政法委副书记，省公安厅党委书记、厅长兼督察长。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-xia-fengjian-profile-20260724"
+        },
+        "work": {
+          "value": "负责公安、司法、退役军人、国家安全、军民关系、信访等方面的工作。\n分管省公安厅、省司法厅、省退役军人事务厅、省信访局。\n联系省国家安全厅、山东出入境边防检查总站、山东海警局。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-xia-fengjian-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-xia-fengjian-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-sd-xu-wen-current",
+      "personId": "sd-xu-wen",
+      "positionId": "position-shandong-51fe1c3f79",
+      "organizationId": "org-shandong-government",
+      "jurisdictionId": "shandong",
+      "status": "current",
+      "sortOrder": 9,
+      "directoryCategory": "秘书长",
+      "directoryLabel": "徐　闻",
+      "displayedTitle": "秘书长",
+      "profileUrl": "http://www.shandong.gov.cn/col/col341574/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-shandong-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-sd-xu-wen-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任省政府党组成员、秘书长，办公厅党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-sd-xu-wen-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-sd-xu-wen-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-shandong-directory-20260724",
+        "evidence-sd-xu-wen-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-ren-gang-current",
+      "personId": "qd-ren-gang",
+      "positionId": "position-qingdao-39a16bcf2e",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 0,
+      "directoryCategory": "市长",
+      "directoryLabel": "任刚",
+      "displayedTitle": "市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202012/t20201210_2786229.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-ren-gang-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市委副书记，市长、市政府党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-ren-gang-profile-20260724"
+        },
+        "work": {
+          "value": "主持市政府全面工作，负责审计方面的工作。\n分管市审计局。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-ren-gang-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-ren-gang-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-han-yaodong-current",
+      "personId": "qd-han-yaodong",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 1,
+      "directoryCategory": "副市长",
+      "directoryLabel": "韩耀东",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202607/t20260714_10675673.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-han-yaodong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市委常委，副市长、市政府党组副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-han-yaodong-profile-20260724"
+        },
+        "work": {
+          "value": "负责市政府常务工作。负责市政府机关、发展改革、财税、金融、安全生产、应急管理、统计、国防动员、政研、行政审批、住房公积金，口岸、打私、政务公开等方面工作。\n分管市政府办公厅、市发展改革委、市财政局、市应急局、市统计局、市国动办、市政府研究室、市行政审批局，市住房公积金管理中心。\n联系市消防救援支队，市政府新闻办、市地方金融管理局，各民主党派，团市委、市妇联，人民银行青岛市分行、青岛金融监管局、青岛证监局、财政部青岛监管局、国家统计局青岛调查队、市税务局，驻青银行、保险、证券、资产管理机构。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-han-yaodong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-han-yaodong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-zhao-shengcun-current",
+      "personId": "qd-zhao-shengcun",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 2,
+      "directoryCategory": "副市长",
+      "directoryLabel": "赵胜村",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202204/t20220422_5882940.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-shengcun-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市副市长。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-shengcun-profile-20260724"
+        },
+        "work": {
+          "value": "负责民政、市场监管、体育等方面工作。\n分管市民政局、市市场监管局、市体育局。\n联系市残联。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-shengcun-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-zhao-shengcun-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-zhao-yan-current",
+      "personId": "qd-zhao-yan",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 3,
+      "directoryCategory": "副市长",
+      "directoryLabel": "赵燕",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202204/t20220422_5883215.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-yan-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-yan-profile-20260724"
+        },
+        "work": {
+          "value": "负责教育、人力资源社会保障、文化和旅游等方面工作。\n分管市教育局、市人力资源社会保障局、市文化和旅游局。\n联系市政府侨办、市政府外办、市政府台办、市政府港澳办，市社科联（市社科院）、市文联、市侨联，青岛日报社、市广播电视台、市地方史志研究院、市档案馆，驻青高校。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-zhao-yan-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-zhao-yan-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-yu-ruibo-current",
+      "personId": "qd-yu-ruibo",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 4,
+      "directoryCategory": "副市长",
+      "directoryLabel": "于瑞波",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202304/t20230428_7165418.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-yu-ruibo-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市副市长、市政府党组成员，市公安局党委书记、局长、督察长，市委政法委副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-yu-ruibo-profile-20260724"
+        },
+        "work": {
+          "value": "负责公安、司法、退役军人、双拥共建、信访、仲裁等方面工作。\n主持市公安局工作。分管市司法局、市退役军人局、市信访局，青岛仲裁办。\n联系市民族宗教局，市国家安全局，驻青出入境边防检查机构，山东海警局、青岛海警局。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-yu-ruibo-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-yu-ruibo-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-gao-jian-current",
+      "personId": "qd-gao-jian",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 5,
+      "directoryCategory": "副市长",
+      "directoryLabel": "高健",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202507/t20250707_9804231.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-gao-jian-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-gao-jian-profile-20260724"
+        },
+        "work": {
+          "value": "负责水务管理、农业农村、乡村振兴、东西协作、商务、卫生健康、医疗保障、供销等方面工作。\n分管市水务管理局、市农业农村局、市商务局、市卫生健康委、市医保局，市供销社。\n联系市红十字会、市贸促会，青岛海关、商务部驻青岛特派员办事处、山东省慢性病医院、省调水中心青岛分中心、市气象局、市水文中心。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-gao-jian-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-gao-jian-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-bian-cheng-current",
+      "personId": "qd-bian-cheng",
+      "positionId": "position-qingdao-e0f16b52af",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 6,
+      "directoryCategory": "副市长",
+      "directoryLabel": "卞成",
+      "displayedTitle": "副市长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202607/t20260714_10675684.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-bian-cheng-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任青岛市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-bian-cheng-profile-20260724"
+        },
+        "work": {
+          "value": "负责科技、工业和信息化、海洋发展、国有资产管理、大数据、民营经济等方面工作。\n分管市科技局、市工业和信息化局、市海洋发展局、市国资委、市大数据局、市民营经济局，市企业托管中心。\n联系市密码管理局，市总工会、市科协、市工商联，自然资源部北海局、国家深海基地管理中心、市通信管理局、市烟草专卖局，驻青科研院所，驻青电力、烟草、通信等企业。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-bian-cheng-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-bian-cheng-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-qd-li-hucheng-current",
+      "personId": "qd-li-hucheng",
+      "positionId": "position-qingdao-51fe1c3f79",
+      "organizationId": "org-qingdao-government",
+      "jurisdictionId": "qingdao",
+      "status": "current",
+      "sortOrder": 7,
+      "directoryCategory": "秘书长",
+      "directoryLabel": "李虎成",
+      "displayedTitle": "秘书长",
+      "profileUrl": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202012/t20201210_2786227.shtml",
+      "fields": {
+        "directoryCategory": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-qingdao-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-qd-li-hucheng-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任市政府党组成员、秘书长，办公厅党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-li-hucheng-profile-20260724"
+        },
+        "work": {
+          "value": "负责处理市政府日常工作，领导市政府办公厅全面工作。协助任刚同志联系审计方面工作。",
+          "status": "verified",
+          "evidenceId": "evidence-qd-li-hucheng-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-qingdao-directory-20260724",
+        "evidence-qd-li-hucheng-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-yu-haitian-current",
+      "personId": "jn-yu-haitian",
+      "positionId": "position-jinan-39a16bcf2e",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 0,
+      "directoryCategory": "市长",
+      "directoryLabel": "于海田",
+      "displayedTitle": "市长",
+      "profileUrl": "https://www.jinan.gov.cn/col/col79529/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yu-haitian-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市委副书记、市长，市政府党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yu-haitian-profile-20260724"
+        },
+        "work": {
+          "value": "主持市政府全面工作，负责财政、审计方面的工作。\n分管市财政局、市审计局。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yu-haitian-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-yu-haitian-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-lu-tao-current",
+      "personId": "jn-lu-tao",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 1,
+      "directoryCategory": "副市长",
+      "directoryLabel": "吕涛",
+      "displayedTitle": "市委常委、副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col123018/art/2024/art_123018_4989193.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市委常委、副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-lu-tao-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市委常委、副市长，市政府党组副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-lu-tao-profile-20260724"
+        },
+        "work": {
+          "value": "负责市政府常务工作。负责市政府机关、发展改革、安全生产、应急管理、国有资产管理、统计、国防动员、发展战略研究、金融、大数据、12345热线及政务公开等方面工作。协助于海田同志负责财政、审计工作。\n分管市政府办公厅、市发展改革委、市应急局、市国资委、市统计局、市国防动员办公室、市政府研究室、市大数据局，市机关事务服务中心、济南公共资源交易中心，市财政局、市国资委管理的市属国有企业。协助于海田同志分管市财政局、市审计局。\n联系市地方金融管理局，市总工会、团市委，民主党派，市民族宗教局，市税务局、国家统计局济南调查队、市消防救援局，石油分公司、油气管道单位，驻济金融、保险、证券机构。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-lu-tao-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-lu-tao-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-ren-qinghu-current",
+      "personId": "jn-ren-qinghu",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 2,
+      "directoryCategory": "副市长",
+      "directoryLabel": "任庆虎",
+      "displayedTitle": "市委常委、副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col96446/art/2022/art_96446_4915541.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市委常委、副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-qinghu-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市委常委、副市长，市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-qinghu-profile-20260724"
+        },
+        "work": {
+          "value": "负责自然资源和规划、生态环境、住房和城乡建设、城市管理、交通运输、城乡水务、园林和林业绿化等方面工作。\n分管市自然资源和规划局、市生态环境局、市住房城乡建设局、市城管局、市交通运输局、市水务局、市园林和林业绿化局，济南住房公积金中心。\n联系市南部山区管委会，济南黄河河务局、市邮政管理局、市水文中心、山东省济南生态环境监测中心，中国铁路济南局集团有限公司，邮政公司、航空公司。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-qinghu-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-ren-qinghu-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-wang-maozhen-current",
+      "personId": "jn-wang-maozhen",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 3,
+      "directoryCategory": "副市长",
+      "directoryLabel": "王茂祯",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col96445/art/2022/art_96445_4915540.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-wang-maozhen-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市副市长、市政府党组成员，市公安局党委书记、局长。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-wang-maozhen-profile-20260724"
+        },
+        "work": {
+          "value": "负责社会稳定、司法行政、退役军人、信访、民兵预备役等方面工作。\n分管市司法局、市退役军人局、市信访局，济南仲裁办。主持市公安局工作。\n联系市国家安全局，驻济部队。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-wang-maozhen-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-wang-maozhen-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-yang-li-current",
+      "personId": "jn-yang-li",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 4,
+      "directoryCategory": "副市长",
+      "directoryLabel": "杨丽",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col114738/art/2023/art_114738_4944230.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yang-li-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市副市长。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yang-li-profile-20260724"
+        },
+        "work": {
+          "value": "负责民政、商务、体育、投资促进、口岸物流、打私等方面工作。\n分管市民政局、市商务局、市体育局、市投资促进局、市口岸物流办、中国贸促会济南市分会。\n联系市政府侨务办、市政府外事办、市政府台湾事务办、市政府港澳事务办，中国（山东）自由贸易试验区济南片区管委会、济南综合保税区管委会，市档案局、市档案馆，济南广播电视台，市侨联、市工商联、市妇联、市残联、社会团体，海关、边检。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-yang-li-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-yang-li-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-ren-guangfeng-current",
+      "personId": "jn-ren-guangfeng",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 5,
+      "directoryCategory": "副市长",
+      "directoryLabel": "任广锋",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col121164/art/2024/art_121164_4981610.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-guangfeng-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-guangfeng-profile-20260724"
+        },
+        "work": {
+          "value": "负责教育、农业农村、乡村振兴、文化和旅游、卫生健康、医疗保障等方面工作。\n分管市教育局、市农业农村局、市文化和旅游局、市卫生健康委、市医保局，市供销社。\n联系济南新旧动能转换起步区管委会、济南国际医学中心管委会，市气象局、市红十字会、市计划生育协会，老年大学及驻济高校。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ren-guangfeng-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-ren-guangfeng-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-ma-zhiyong-current",
+      "personId": "jn-ma-zhiyong",
+      "positionId": "position-jinan-e0f16b52af",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 6,
+      "directoryCategory": "副市长",
+      "directoryLabel": "马志勇",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.jinan.gov.cn/col/col159/mzy/art/2026/art_1f933327470f441c818873b1d4af9434.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ma-zhiyong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市副市长、市政府党组成员，章丘区委书记。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ma-zhiyong-profile-20260724"
+        },
+        "work": {
+          "value": "负责章丘区相关工作。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-ma-zhiyong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-ma-zhiyong-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-jn-xu-ming-current",
+      "personId": "jn-xu-ming",
+      "positionId": "position-jinan-51fe1c3f79",
+      "organizationId": "org-jinan-government",
+      "jurisdictionId": "jinan",
+      "status": "current",
+      "sortOrder": 7,
+      "directoryCategory": "秘书长",
+      "directoryLabel": "续明",
+      "displayedTitle": "秘书长",
+      "profileUrl": "https://www.jinan.gov.cn/col/col23078/xm/art/2025/art_782ab7483df647c5bd64089a081cd5c4.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-jinan-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-jn-xu-ming-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任济南市政府党组成员、秘书长，办公厅党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-jn-xu-ming-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-jn-xu-ming-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-jinan-directory-20260724",
+        "evidence-jn-xu-ming-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-zhang-mingkang-current",
+      "personId": "yt-zhang-mingkang",
+      "positionId": "position-yantai-39a16bcf2e",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 0,
+      "directoryCategory": "市长",
+      "directoryLabel": "张明康",
+      "displayedTitle": "市委副书记、市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col48053/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市委副书记、市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhang-mingkang-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市委副书记、市长，市政府党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhang-mingkang-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-yt-zhang-mingkang-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-zhang-mingkang-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-shen-jian-current",
+      "personId": "yt-shen-jian",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 1,
+      "directoryCategory": "副市长",
+      "directoryLabel": "沈　健",
+      "displayedTitle": "山东省人民政府副秘书长，烟台市委常委、副市长，山东省第十一批援藏干部领队",
+      "profileUrl": "https://www.yantai.gov.cn/col/col59902/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "山东省人民政府副秘书长，烟台市委常委、副市长，山东省第十一批援藏干部领队",
+          "status": "verified",
+          "evidenceId": "evidence-yt-shen-jian-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "山东省人民政府副秘书长，烟台市委常委、副市长，山东省第十一批援藏干部领队。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-shen-jian-profile-20260724"
+        },
+        "work": {
+          "value": "参加山东省第十一批援藏工作。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-shen-jian-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-shen-jian-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-li-jintao-current",
+      "personId": "yt-li-jintao",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "former",
+      "sortOrder": 2,
+      "directoryCategory": "市委常委、副市长",
+      "directoryLabel": "李金涛",
+      "displayedTitle": "市委常委、副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col108464/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "市委常委、副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "市委常委、副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-li-jintao-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市委常委、副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-li-jintao-profile-20260724"
+        },
+        "work": {
+          "value": "负责自然资源和规划、生态环境、住房城乡建设、城管、交通、水利、商务、林业、投资促进、口岸、自贸试验区等方面工作。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-li-jintao-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-li-jintao-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-sui-zilin-current",
+      "personId": "yt-sui-zilin",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 3,
+      "directoryCategory": "副市长",
+      "directoryLabel": "隋子林",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col47577/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-sui-zilin-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市副市长，民革烟台市委会主委。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-sui-zilin-profile-20260724"
+        },
+        "work": {
+          "value": "负责人力资源和社会保障、文化和旅游、外事、体育、供销等方面的工作。\n分管市人力资源社会保障局、市文化和旅游局、市外办、市体育局、市轻工联社、市供销社。\n联系市政府台湾事务办公室、市政府港澳事务办公室、市档案局、市档案馆、市地方史志研究院、市融媒体中心、市总工会、市妇联、市科协、市文联、市社科联、市侨联、市工商联、市民族宗教局、各民主党派。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-sui-zilin-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-sui-zilin-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-zhang-tao-current",
+      "personId": "yt-zhang-tao",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 4,
+      "directoryCategory": "副市长",
+      "directoryLabel": "张　涛",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col108140/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhang-tao-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市副市长、市政府党组成员，市委政法委副书记，市公安局党委书记、局长、督察长。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhang-tao-profile-20260724"
+        },
+        "work": {
+          "value": "负责公安、国家安全、司法、军民关系、退役军人、信访、仲裁、打击走私等方面的工作。\n分管市公安局、市司法局、市退役军人局、市信访局、市仲裁办。\n联系市国家安全局、驻烟部队。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhang-tao-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-zhang-tao-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-xie-pengfei-current",
+      "personId": "yt-xie-pengfei",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 5,
+      "directoryCategory": "副市长",
+      "directoryLabel": "谢鹏飞",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col120119/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-xie-pengfei-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-xie-pengfei-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-yt-xie-pengfei-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-xie-pengfei-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-lin-yutao-current",
+      "personId": "yt-lin-yutao",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 6,
+      "directoryCategory": "副市长",
+      "directoryLabel": "林钰涛",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col118940/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-lin-yutao-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市副市长、市政府党组成员，蓬莱区委书记、党校校长，烟台黄渤海新区〔烟台经济技术开发区、中国（山东）自由贸易试验区烟台片区〕党工委副书记。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-lin-yutao-profile-20260724"
+        },
+        "work": {
+          "value": "负责教育、民政、农业和农村、乡村振兴、海洋发展和渔业、卫生健康、医疗保障、大数据等方面的工作。\n分管市教育局、市民政局、市农业农村局（市乡村振兴局）、市海洋发展和渔业局、市卫生健康委、市医保局、市大数据局。\n联系团市委、市残联、市红十字会、驻烟高等院校。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-lin-yutao-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-lin-yutao-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-liu-haibin-current",
+      "personId": "yt-liu-haibin",
+      "positionId": "position-yantai-e0f16b52af",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 7,
+      "directoryCategory": "副市长",
+      "directoryLabel": "刘海彬",
+      "displayedTitle": "副市长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col120503/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "副市长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-liu-haibin-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市副市长、市政府党组成员。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-liu-haibin-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-yt-liu-haibin-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-liu-haibin-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-yt-zhao-xiaofeng-current",
+      "personId": "yt-zhao-xiaofeng",
+      "positionId": "position-yantai-51fe1c3f79",
+      "organizationId": "org-yantai-government",
+      "jurisdictionId": "yantai",
+      "status": "current",
+      "sortOrder": 8,
+      "directoryCategory": "秘书长",
+      "directoryLabel": "赵晓峰",
+      "displayedTitle": "烟台市政府秘书长",
+      "profileUrl": "https://www.yantai.gov.cn/col/col59708/index.html",
+      "fields": {
+        "directoryCategory": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-yantai-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": "烟台市政府秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhao-xiaofeng-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任烟台市政府党组成员、秘书长，市政府机关党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhao-xiaofeng-profile-20260724"
+        },
+        "work": {
+          "value": "负责处理市政府日常工作，领导市政府办公室工作。",
+          "status": "verified",
+          "evidenceId": "evidence-yt-zhao-xiaofeng-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-yantai-directory-20260724",
+        "evidence-yt-zhao-xiaofeng-profile-20260724"
+      ]
+    },
+    {
+      "id": "tenure-state-wu-zhenglong-51fe1c3f79-current",
+      "personId": "state-wu-zhenglong",
+      "positionId": "position-state-51fe1c3f79",
+      "organizationId": "org-state-government",
+      "jurisdictionId": "state",
+      "status": "current",
+      "sortOrder": 8,
+      "directoryCategory": "秘书长",
+      "directoryLabel": "吴政隆（兼）",
+      "displayedTitle": null,
+      "profileUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5746397.htm",
+      "fields": {
+        "directoryCategory": {
+          "value": "秘书长",
+          "status": "verified",
+          "evidenceId": "evidence-state-directory-20260724"
+        },
+        "displayedTitle": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        },
+        "currentOfficeText": {
+          "value": "现任中共二十届中央委员，国务委员、国务院党组成员，国务院秘书长、机关党组书记。",
+          "status": "verified",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        },
+        "work": {
+          "value": null,
+          "status": "not-published",
+          "evidenceId": "evidence-state-wu-zhenglong-profile-20260724"
+        }
+      },
+      "evidenceIds": [
+        "evidence-state-directory-20260724",
+        "evidence-state-wu-zhenglong-profile-20260724"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence-state-directory-20260724",
+      "kind": "official-directory",
+      "jurisdictionId": "state",
+      "personId": null,
+      "url": "https://www.gov.cn/gwyzzjg/",
+      "pageTitle": "国务院组织机构_中国政府网",
+      "retrievedAt": "2026-07-24T11:49:09+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "rosterMembership",
+        "directoryOrder",
+        "directoryCategory"
+      ],
+      "note": "国务院组织机构页未显示明确更新时间；现任性依据为核验时页面当前展示名单。"
+    },
+    {
+      "id": "evidence-state-organizations-20260724",
+      "kind": "official-organization-directory",
+      "jurisdictionId": "state",
+      "personId": null,
+      "url": "https://www.gov.cn/gwyzzjg/",
+      "pageTitle": "国务院组织机构_中国政府网",
+      "retrievedAt": "2026-07-26T09:36:13+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "organizationName",
+        "organizationType",
+        "organizationParent"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-shandong-directory-20260724",
+      "kind": "official-directory",
+      "jurisdictionId": "shandong",
+      "personId": null,
+      "url": "http://www.shandong.gov.cn/col/col100624/index.html",
+      "pageTitle": "山东省人民政府 省政府领导",
+      "retrievedAt": "2026-07-24T11:49:24+08:00",
+      "publisherUpdatedAt": "2026-05-12T21:00:34+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "rosterMembership",
+        "directoryOrder",
+        "directoryCategory"
+      ],
+      "note": "领导目录制作时间显示为 2026-05-12；另与 2026-07-23 政务公开入口交叉核对。"
+    },
+    {
+      "id": "evidence-shandong-organizations-20260724",
+      "kind": "official-organization-directory",
+      "jurisdictionId": "shandong",
+      "personId": null,
+      "url": "http://www.shandong.gov.cn/col/col305184/index.html?vc_xxgkarea=113700000045022274&number=SD26",
+      "pageTitle": "山东省人民政府 机关简介",
+      "retrievedAt": "2026-07-26T09:36:13+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "organizationName",
+        "organizationType",
+        "organizationParent"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qingdao-directory-20260724",
+      "kind": "official-directory",
+      "jurisdictionId": "qingdao",
+      "personId": null,
+      "url": "http://www.qingdao.gov.cn/zwgk/",
+      "pageTitle": "政府信息公开_青岛政务网",
+      "retrievedAt": "2026-07-24T11:51:05+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "rosterMembership",
+        "directoryOrder",
+        "directoryCategory"
+      ],
+      "note": "名单同时出现在青岛政府信息公开首页和各领导个人页；核验时未看到统一更新时间。"
+    },
+    {
+      "id": "evidence-qingdao-organizations-20260724",
+      "kind": "official-organization-directory",
+      "jurisdictionId": "qingdao",
+      "personId": null,
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfgzjg/",
+      "pageTitle": "市政府工作机构_青岛政务网",
+      "retrievedAt": "2026-07-26T09:36:13+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "organizationName",
+        "organizationType",
+        "organizationParent"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jinan-directory-20260724",
+      "kind": "official-directory",
+      "jurisdictionId": "jinan",
+      "personId": null,
+      "url": "https://www.jinan.gov.cn/col/col79529/index.html",
+      "pageTitle": "市长",
+      "retrievedAt": "2026-07-24T11:51:05+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "rosterMembership",
+        "directoryOrder",
+        "directoryCategory"
+      ],
+      "note": "市长页当前领导目录列出 1 名市长、6 名副市长和 1 名秘书长。"
+    },
+    {
+      "id": "evidence-jinan-organizations-20260724",
+      "kind": "official-organization-directory",
+      "jurisdictionId": "jinan",
+      "personId": null,
+      "url": "https://www.jinan.gov.cn/col/col98278/index.html",
+      "pageTitle": "机构职能",
+      "retrievedAt": "2026-07-26T09:36:13+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "organizationName",
+        "organizationType",
+        "organizationParent"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yantai-directory-20260724",
+      "kind": "official-directory",
+      "jurisdictionId": "yantai",
+      "personId": null,
+      "url": "https://www.yantai.gov.cn/col/col11810/index.html",
+      "pageTitle": "市政府领导",
+      "retrievedAt": "2026-07-24T11:51:03.536+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:21+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "rosterMembership",
+        "directoryOrder",
+        "directoryCategory"
+      ],
+      "note": "领导目录页面元数据显示 MakeTime 为 2026-06-17 16:28:08。"
+    },
+    {
+      "id": "evidence-yantai-organizations-20260724",
+      "kind": "official-organization-directory",
+      "jurisdictionId": "yantai",
+      "personId": null,
+      "url": "https://www.yantai.gov.cn/col/col12205/index.html",
+      "pageTitle": "机构职能汇总专栏",
+      "retrievedAt": "2026-07-26T09:36:13+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "fieldCoverage": [
+        "organizationName",
+        "organizationType",
+        "organizationParent"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-li-qiang-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-li-qiang",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746205.htm",
+      "pageTitle": "李强同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-ding-xuexiang-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-ding-xuexiang",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746378.htm",
+      "pageTitle": "丁薛祥同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-he-lifeng-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-he-lifeng",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746379.htm",
+      "pageTitle": "何立峰同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-zhang-guoqing-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-zhang-guoqing",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746381.htm",
+      "pageTitle": "张国清同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-liu-guozhong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-liu-guozhong",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746382.htm",
+      "pageTitle": "刘国中同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-wang-xiaohong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-wang-xiaohong",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746384.htm",
+      "pageTitle": "王小洪同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-wu-zhenglong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-wu-zhenglong",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746397.htm",
+      "pageTitle": "吴政隆同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-state-shen-yiqin-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "state",
+      "personId": "state-shen-yiqin",
+      "url": "https://www.gov.cn/guoqing/2023-03/12/content_5746395.htm",
+      "pageTitle": "谌贻琴同志简历_人物资料_中国政府网",
+      "retrievedAt": "2026-07-24T11:48:56+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-zhou-naixiang-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-zhou-naixiang",
+      "url": "http://www.shandong.gov.cn/col/col219045/index.html",
+      "pageTitle": "山东省人民政府 周乃翔",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-24T09:39:51+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-zhang-haibo-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-zhang-haibo",
+      "url": "http://www.shandong.gov.cn/col/col345372/index.html",
+      "pageTitle": "山东省人民政府 张海波",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-24T09:40:26+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-chen-ping-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-chen-ping",
+      "url": "http://www.shandong.gov.cn/col/col317092/index.html",
+      "pageTitle": "山东省人民政府 陈　平",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-18T08:54:12+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-wang-guiying-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-wang-guiying",
+      "url": "http://www.shandong.gov.cn/col/col317095/index.html",
+      "pageTitle": "山东省人民政府 王桂英",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-19T09:39:02+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-wen-nuan-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-wen-nuan",
+      "url": "http://www.shandong.gov.cn/col/col350067/index.html",
+      "pageTitle": "山东省人民政府 温　暖",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-15T08:53:26+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-li-xiaolong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-li-xiaolong",
+      "url": "http://www.shandong.gov.cn/col/col364479/index.html",
+      "pageTitle": "山东省人民政府 李晓龙",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-21T08:52:07+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-sun-ximin-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-sun-ximin",
+      "url": "http://www.shandong.gov.cn/col/col356238/index.html",
+      "pageTitle": "山东省人民政府 孙喜民",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-24T08:58:34+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-yan-jianbo-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-yan-jianbo",
+      "url": "http://www.shandong.gov.cn/col/col366179/index.html",
+      "pageTitle": "山东省人民政府 闫剑波",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-21T11:20:01+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-xia-fengjian-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-xia-fengjian",
+      "url": "http://www.shandong.gov.cn/col/col367778/index.html",
+      "pageTitle": "山东省人民政府 夏凤俭",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-07-22T08:57:58+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-sd-xu-wen-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "shandong",
+      "personId": "sd-xu-wen",
+      "url": "http://www.shandong.gov.cn/col/col341574/index.html",
+      "pageTitle": "山东省人民政府 徐　闻",
+      "retrievedAt": "2026-07-24T11:47:34+08:00",
+      "publisherUpdatedAt": "2026-06-11T14:41:38+08:00",
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-ren-gang-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-ren-gang",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202012/t20201210_2786229.shtml",
+      "pageTitle": "任　刚_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-han-yaodong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-han-yaodong",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202607/t20260714_10675673.shtml",
+      "pageTitle": "韩耀东_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-zhao-shengcun-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-zhao-shengcun",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202204/t20220422_5882940.shtml",
+      "pageTitle": "赵胜村_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-zhao-yan-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-zhao-yan",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202204/t20220422_5883215.shtml",
+      "pageTitle": "赵　燕_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-yu-ruibo-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-yu-ruibo",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202304/t20230428_7165418.shtml",
+      "pageTitle": "于瑞波_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-gao-jian-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-gao-jian",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202507/t20250707_9804231.shtml",
+      "pageTitle": "高　健_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-bian-cheng-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-bian-cheng",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202607/t20260714_10675684.shtml",
+      "pageTitle": "卞　成_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-qd-li-hucheng-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "qingdao",
+      "personId": "qd-li-hucheng",
+      "url": "http://www.qingdao.gov.cn/zwgk/zdgk/jgzn/szfld/202012/t20201210_2786227.shtml",
+      "pageTitle": "李虎成_青岛政务网",
+      "retrievedAt": "2026-07-24T11:48:16+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "http",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-yu-haitian-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-yu-haitian",
+      "url": "https://www.jinan.gov.cn/col/col79529/index.html",
+      "pageTitle": "市长",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-lu-tao-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-lu-tao",
+      "url": "https://www.jinan.gov.cn/col123018/art/2024/art_123018_4989193.html",
+      "pageTitle": "吕　涛",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-ren-qinghu-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-ren-qinghu",
+      "url": "https://www.jinan.gov.cn/col96446/art/2022/art_96446_4915541.html",
+      "pageTitle": "任庆虎",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-wang-maozhen-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-wang-maozhen",
+      "url": "https://www.jinan.gov.cn/col96445/art/2022/art_96445_4915540.html",
+      "pageTitle": "王茂祯",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-yang-li-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-yang-li",
+      "url": "https://www.jinan.gov.cn/col114738/art/2023/art_114738_4944230.html",
+      "pageTitle": "杨　丽",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-ren-guangfeng-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-ren-guangfeng",
+      "url": "https://www.jinan.gov.cn/col121164/art/2024/art_121164_4981610.html",
+      "pageTitle": "任广锋",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-ma-zhiyong-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-ma-zhiyong",
+      "url": "https://www.jinan.gov.cn/col/col159/mzy/art/2026/art_1f933327470f441c818873b1d4af9434.html",
+      "pageTitle": "马志勇",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": "2026-06-18T14:35:08+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-jn-xu-ming-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "jinan",
+      "personId": "jn-xu-ming",
+      "url": "https://www.jinan.gov.cn/col/col23078/xm/art/2025/art_782ab7483df647c5bd64089a081cd5c4.html",
+      "pageTitle": "续 明",
+      "retrievedAt": "2026-07-24T11:48:20+08:00",
+      "publisherUpdatedAt": null,
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-zhang-mingkang-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-zhang-mingkang",
+      "url": "https://www.yantai.gov.cn/col/col48053/index.html",
+      "pageTitle": "张明康",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-shen-jian-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-shen-jian",
+      "url": "https://www.yantai.gov.cn/col/col59902/index.html",
+      "pageTitle": "沈健",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:17+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-li-jintao-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-li-jintao",
+      "url": "https://www.yantai.gov.cn/col/col108464/index.html",
+      "pageTitle": "烟台市政府门户网站-首页",
+      "retrievedAt": "2026-07-24T11:51:07.385+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:40:59+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "soft-unreachable-200-to-home"
+    },
+    {
+      "id": "evidence-yt-sui-zilin-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-sui-zilin",
+      "url": "https://www.yantai.gov.cn/col/col47577/index.html",
+      "pageTitle": "隋子林",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:16+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-zhang-tao-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-zhang-tao",
+      "url": "https://www.yantai.gov.cn/col/col108140/index.html",
+      "pageTitle": "张涛",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:16+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-xie-pengfei-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-xie-pengfei",
+      "url": "https://www.yantai.gov.cn/col/col120119/index.html",
+      "pageTitle": "谢鹏飞",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:21+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-lin-yutao-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-lin-yutao",
+      "url": "https://www.yantai.gov.cn/col/col118940/index.html",
+      "pageTitle": "林钰涛",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-liu-haibin-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-liu-haibin",
+      "url": "https://www.yantai.gov.cn/col/col120503/index.html",
+      "pageTitle": "刘海彬",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    },
+    {
+      "id": "evidence-yt-zhao-xiaofeng-profile-20260724",
+      "kind": "official-profile",
+      "jurisdictionId": "yantai",
+      "personId": "yt-zhao-xiaofeng",
+      "url": "https://www.yantai.gov.cn/col/col59708/index.html",
+      "pageTitle": "赵晓峰",
+      "retrievedAt": "2026-07-24T11:51:07+08:00",
+      "publisherUpdatedAt": "2026-07-24T11:22:21+08:00",
+      "transport": "https",
+      "snapshotStatus": "online-reference-only",
+      "contentHash": null,
+      "mediaRightsStatus": "review-required",
+      "fieldCoverage": [
+        "displayedTitle",
+        "currentOfficeText",
+        "work"
+      ],
+      "sourceHealth": "reachable"
+    }
+  ],
+  "publicSummary": {
+    "people": 43,
+    "currentPeople": 42,
+    "currentTenures": 43,
+    "formerTenures": 1,
+    "evidence": 53
+  }
+}

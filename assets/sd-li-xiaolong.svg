@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-labelledby="title desc">
-  <title id="title">李晓龙姓名档案占位图</title>
-  <desc id="desc">公开版本暂不展示官网照片，等待图片复用权利审查。</desc>
-  <rect width="400" height="500" fill="#e7dfcf"/>
-  <rect x="18" y="18" width="364" height="464" fill="none" stroke="#887f70" stroke-width="1"/>
-  <path d="M18 96h364M18 404h364" stroke="#c8beab" stroke-width="1"/>
-  <path d="M54 57h86" stroke="#a52a20" stroke-width="4"/>
-  <text x="54" y="78" fill="#6f695e" font-family="monospace" font-size="12" letter-spacing="2">PUBLIC RECORD</text>
-  <text x="200" y="248" text-anchor="middle" fill="#191711" font-family="Songti SC, STSong, serif" font-size="68" font-weight="700" letter-spacing="8">李晓龙</text>
-  <text x="200" y="296" text-anchor="middle" fill="#a52a20" font-family="PingFang SC, sans-serif" font-size="20">副省长</text>
-  <text x="200" y="441" text-anchor="middle" fill="#6f695e" font-family="PingFang SC, sans-serif" font-size="13">照片待复用权利审查</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 700" role="img" aria-labelledby="title desc">
+  <title id="title">李晓龙姓名档案图</title>
+  <desc id="desc">公档项目自制姓名档案图，不是人物肖像</desc>
+  <rect width="520" height="700" fill="#e9e0cf"/>
+  <rect x="26" y="26" width="468" height="648" fill="none" stroke="#25211b" stroke-width="2"/>
+  <rect x="54" y="54" width="86" height="86" fill="#a23225"/>
+  <text x="97" y="112" text-anchor="middle" fill="#fff8eb" font-size="40" font-family="serif">公档</text>
+  <line x1="72" y1="206" x2="448" y2="206" stroke="#a23225" stroke-width="3"/>
+  <text x="260" y="358" text-anchor="middle" fill="#25211b" font-size="82" font-family="serif" font-weight="700">李晓龙</text>
+  <text x="260" y="425" text-anchor="middle" fill="#625b50" font-size="25" font-family="serif" letter-spacing="8">姓名档案</text>
+  <line x1="72" y1="490" x2="448" y2="490" stroke="#9c9384"/>
+  <text x="260" y="546" text-anchor="middle" fill="#625b50" font-size="19" font-family="sans-serif">公开信息核验记录</text>
+  <text x="260" y="586" text-anchor="middle" fill="#625b50" font-size="17" font-family="sans-serif">非政府官方网站 · 非人物肖像</text>
 </svg>

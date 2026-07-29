@@ -3,15 +3,42 @@ function normalize(value) {
 }
 
 export function filterPeople(data, options = {}) {
-  const { jurisdictionId = 'all', query = '', role = 'all' } = options;
+  const {
+    jurisdictionId = 'all',
+    query = '',
+    role = 'all',
+    level = 'all',
+    organizationSystem = 'all',
+    evidenceStatus = 'all',
+    workStatus = 'all',
+    verifiedAfter = '',
+  } = options;
   const normalizedQuery = normalize(query);
 
   return data.people.filter((person) => {
     if (jurisdictionId !== 'all' && person.jurisdiction !== jurisdictionId) return false;
-    if (role !== 'all' && !normalize(person.role).includes(normalize(role))) return false;
+    const jurisdiction = data.jurisdictions.find((item) => item.id === person.jurisdiction);
+    if (level !== 'all' && jurisdiction?.level !== level) return false;
+    if (organizationSystem !== 'all' && person.organizationSystem !== organizationSystem) return false;
+    if (
+      role !== 'all'
+      && !(person.roleCategories ?? []).some((item) => normalize(item) === normalize(role))
+      && !normalize(person.role).includes(normalize(role))
+    ) return false;
+    if (evidenceStatus !== 'all' && !Object.values(person.fieldStatuses ?? {}).includes(evidenceStatus)) return false;
+    if (workStatus === 'published' && !person.work) return false;
+    if (workStatus === 'not-published' && person.fieldStatuses?.work !== 'not-published') return false;
+    if (
+      workStatus === 'pending'
+      && !Object.values(person.fieldStatuses ?? {}).some((status) => (
+        status === 'conflict'
+        || status === 'source-unavailable'
+        || status === 'stale-review-required'
+      ))
+    ) return false;
+    if (verifiedAfter && (!person.verifiedAt || person.verifiedAt.slice(0, 10) < verifiedAfter)) return false;
     if (!normalizedQuery) return true;
 
-    const jurisdiction = data.jurisdictions.find((item) => item.id === person.jurisdiction);
     const haystack = [
       person.name,
       person.role,
