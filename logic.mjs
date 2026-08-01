@@ -75,3 +75,26 @@ export function getJurisdictionCounts(data) {
     return counts;
   }, {});
 }
+
+export function getRecentNews(data, options = {}) {
+  const { jurisdictionId = 'all', limit = Infinity } = options;
+  const jurisdictions = new Map(data.jurisdictions.map((item) => [item.id, item]));
+  const items = data.people
+    .filter((person) => jurisdictionId === 'all' || person.jurisdiction === jurisdictionId)
+    .flatMap((person) => (person.recentNews ?? []).map((item) => ({
+      ...item,
+      person,
+      jurisdiction: jurisdictions.get(person.jurisdiction),
+    })))
+    .sort((a, b) => (
+      String(b.date ?? '').localeCompare(String(a.date ?? ''))
+      || String(a.person.name).localeCompare(String(b.person.name), 'zh-CN')
+    ));
+
+  const seenUrls = new Set();
+  return items.filter((item) => {
+    if (!item.url || seenUrls.has(item.url)) return false;
+    seenUrls.add(item.url);
+    return true;
+  }).slice(0, limit);
+}

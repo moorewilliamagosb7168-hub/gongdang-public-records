@@ -3,6 +3,7 @@ import {
   getFeaturedPerson,
   getJurisdictionCounts,
   getJurisdictionPath,
+  getRecentNews,
 } from './logic.mjs';
 import {
   evidenceFacts,
@@ -29,6 +30,7 @@ let suppressDialogCloseRoute = false;
 const viewLabels = {
   leaders: '现任领导',
   organizations: '机构目录',
+  news: '近期新闻',
   method: '核验说明',
 };
 
@@ -48,6 +50,11 @@ function safeUrl(value) {
   } catch {
     return '#';
   }
+}
+
+function formatIsoDate(value) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value ?? ''));
+  return match ? `${match[1]}年${Number(match[2])}月${Number(match[3])}日` : String(value ?? '');
 }
 
 function routeFromHash() {
@@ -206,7 +213,7 @@ function issueHeader(region, peopleCount) {
 
 function toolbar(regionId, view) {
   const tabs = `<div class="view-tabs" role="tablist" aria-label="公报内容">
-    ${Object.entries(viewLabels).map(([id, label]) => `<button class="view-tab" type="button" role="tab" data-view="${id}" aria-selected="${view === id}">${label}</button>`).join('')}
+    ${Object.entries(viewLabels).map(([id, label]) => `<button id="view-tab-${id}" class="view-tab" type="button" role="tab" data-view="${id}" aria-controls="view-content" aria-selected="${view === id}" tabindex="${view === id ? '0' : '-1'}">${label}</button>`).join('')}
   </div>`;
   if (view !== 'leaders') return tabs;
 
@@ -330,7 +337,7 @@ function leadersView(region) {
         <h3>${escapeHtml(featured.name)}</h3>
         <p class="featured-role">${escapeHtml(featured.role)}</p>
         <p class="current-text">${escapeHtml(featured.current)}</p>
-        <div class="record-flags"><span class="record-flag verified">现任目录已核对</span><span class="record-flag">官方人物页</span><span class="record-flag">${featured.profileSupplement?.photo ? '官网来源照片' : '自制姓名档案图'}</span></div>
+        <div class="record-flags"><span class="record-flag verified">现任目录已核对</span><span class="record-flag">官方人物页</span><span class="record-flag">${featured.photoKind === 'official-source' ? '官网来源照片' : '自制姓名档案图'}</span></div>
         <div class="record-actions"><button class="open-record" type="button" data-person-id="${escapeHtml(featured.id)}">快速查看</button><a class="permanent-link" href="./${escapeHtml(featured.permanentUrl)}">人物永久页</a></div>
       </div>
     </article>` : '';
@@ -387,7 +394,37 @@ function organizationsView(region) {
     ${sourceBulletin(region)}`;
 }
 
+function recentNewsView(region) {
+  const items = getRecentNews(archiveData, { jurisdictionId: region.id, limit: 24 });
+  const scopeLabel = region.id === 'all' ? '首批收录地域' : region.name;
+  const content = items.length ? `<ol class="recent-news-list">
+    ${items.map((item) => `<li>
+      <div class="recent-news-meta"><time datetime="${escapeHtml(item.date)}">${escapeHtml(formatIsoDate(item.date))}</time><span>${escapeHtml(item.source ?? '政府官网')}</span></div>
+      <div class="recent-news-copy">
+        <p class="news-person"><a href="./${escapeHtml(item.person.permanentUrl)}">${escapeHtml(item.person.name)}</a><span>· ${escapeHtml(item.jurisdiction?.name ?? '')}</span></p>
+        <h3><a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}<span aria-hidden="true">↗</span></a></h3>
+        ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ''}
+      </div>
+    </li>`).join('')}
+  </ol>` : `<section class="empty-state">
+    <p>NO PUBLISHED NEWS IN THIS SAMPLE</p>
+    <h2>本卷暂未收录近期官方报道</h2>
+    <p>这表示当前样板尚未补录，不表示相关人物没有公开活动或报道。</p>
+  </section>`;
+  return `
+    <section class="news-view" aria-labelledby="news-title">
+      <div class="section-heading">
+        <div><p>LATEST OFFICIAL COVERAGE</p><h2 id="news-title">近期官方报道</h2></div>
+        <p>汇集${escapeHtml(scopeLabel)}已收录人物的政府官网报道，按页面标示日期倒序排列。</p>
+      </div>
+      ${content}
+    </section>
+    ${sourceBulletin(region)}`;
+}
+
 function methodView(region) {
+  const officialPhotoCount = archiveData.people.filter((person) => person.photoKind === 'official-source').length;
+  const nameCardCount = archiveData.people.length - officialPhotoCount;
   return `
     <section class="method-sheet" aria-labelledby="method-title">
       <div class="section-heading"><div><p>VERIFICATION METHOD</p><h2 id="method-title">核验与发布说明</h2></div></div>
@@ -395,7 +432,7 @@ function methodView(region) {
       <div class="method-section"><span class="number">01 / SOURCE</span><div><h3>来源优先级</h3><p>先读取领导总目录，再进入每位人物官方页面核对“现任”句与分工。搜索引擎只用于发现链接，不作为事实证据。</p></div></div>
       <div class="method-section"><span class="number">02 / CURRENT</span><div><h3>现任状态</h3><p>“已核对”表示访问日期时官网目录和人物页一致。它不是永久任职证明；后续更新需要重新抓取并比较。</p></div></div>
       <div class="method-section"><span class="number">03 / MISSING</span><div><h3>缺失不补造</h3><p>人物页没有分工或独立显示职务时，字段值保持为空并标记“官方未发布”；来源打不开时则标记“来源暂不可用”，两者不混用。</p></div></div>
-      <div class="method-section"><span class="number">04 / MEDIA</span><div><h3>媒体与权利</h3><p>公开站只发布 43 张自制姓名档案图，不重新发布尚未完成复用权利审查的政府官网人物照片，也不使用 AI 生成真人肖像。</p></div></div>
+      <div class="method-section"><span class="number">04 / MEDIA</span><div><h3>媒体与权利</h3><p>当前现任目录中，${officialPhotoCount} 位青岛样板人物采用列明来源的政府人物页照片，并标注“复用权利待复核”；其余 ${nameCardCount} 位使用本站自制姓名档案图。本站不使用 AI 生成真人肖像。</p></div></div>
       <div class="method-section"><span class="number">05 / IDENTITY</span><div><h3>项目独立性</h3><p>“公档”是独立信息整理项目，不使用国徽、政府标识或仿官方印章，也不提供政务服务。</p></div></div>
       ${region.id === 'all' ? '' : `<p class="organization-note">当前卷说明：${escapeHtml(region.sourceNote)} ${escapeHtml(region.transportNote)}</p>`}
     </section>`;
@@ -418,8 +455,8 @@ function renderRoute() {
   archiveContent.innerHTML = `
     ${issueHeader(region, peopleCount)}
     ${toolbar(route.region, route.view)}
-    <div id="view-content">
-      ${route.view === 'leaders' ? leadersView(region) : route.view === 'organizations' ? organizationsView(region) : methodView(region)}
+    <div id="view-content" role="tabpanel" aria-labelledby="view-tab-${escapeHtml(route.view)}" tabindex="0">
+      ${route.view === 'leaders' ? leadersView(region) : route.view === 'organizations' ? organizationsView(region) : route.view === 'news' ? recentNewsView(region) : methodView(region)}
     </div>`;
   document.title = `${region.name}公开履历公报｜公档`;
   bindContentEvents(route);
@@ -437,6 +474,20 @@ function bindContentEvents(route) {
   });
   archiveContent.querySelectorAll('[data-view]').forEach((button) => {
     button.addEventListener('click', () => updateRoute({ view: button.dataset.view, person: null }));
+    button.addEventListener('keydown', (event) => {
+      const tabs = [...archiveContent.querySelectorAll('[data-view]')];
+      const currentIndex = tabs.indexOf(button);
+      let nextIndex = null;
+      if (event.key === 'ArrowRight') nextIndex = (currentIndex + 1) % tabs.length;
+      if (event.key === 'ArrowLeft') nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+      if (event.key === 'Home') nextIndex = 0;
+      if (event.key === 'End') nextIndex = tabs.length - 1;
+      if (nextIndex === null) return;
+      event.preventDefault();
+      const nextView = tabs[nextIndex].dataset.view;
+      updateRoute({ view: nextView, person: null });
+      requestAnimationFrame(() => archiveContent.querySelector(`[data-view="${nextView}"]`)?.focus());
+    });
   });
   archiveContent.querySelectorAll('[data-person-id]').forEach((button) => {
     button.addEventListener('click', () => {
@@ -462,7 +513,15 @@ function bindContentEvents(route) {
     replacement?.focus();
     replacement?.setSelectionRange(nextQuery.length, nextQuery.length);
   };
-  search?.addEventListener('input', () => applySearch(true));
+  let searchCompositionActive = false;
+  search?.addEventListener('compositionstart', () => { searchCompositionActive = true; });
+  search?.addEventListener('compositionend', () => {
+    searchCompositionActive = false;
+    applySearch(true);
+  });
+  search?.addEventListener('input', (event) => {
+    if (!searchCompositionActive && !event.isComposing) applySearch(true);
+  });
   search?.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter') return;
     event.preventDefault();

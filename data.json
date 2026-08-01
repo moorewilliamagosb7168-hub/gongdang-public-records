@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "公档·公开履历档案",
-    "edition": "青岛样板 V1 · 2026-07",
+    "edition": "青岛样板 V1.1 · 2026-08",
     "retrievedAt": "2026-07-24",
     "scope": "当前公开展示 42 位现任人员；另保留 1 位目录变更人员的历史档案。",
     "notice": "本项目为独立公共信息整理，不是政府官方网站。当前仅为首批试录，不代表完整覆盖。"
@@ -172,7 +172,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1959-07",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "浙江瑞安",
+        "careerStart": "1976-07",
+        "education": "中央党校研究生；高级管理人员工商管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "总理",
         "displayedTitle": null,
@@ -250,6 +258,8 @@
       "photo": "assets/state-li-qiang.svg",
       "photoAlt": "李强姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -276,7 +286,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1962-09",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "江苏南通",
+        "careerStart": "1982-08",
+        "education": "复旦大学管理学院行政管理专业，在职研究生；理学硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副总理",
         "displayedTitle": null,
@@ -354,6 +372,8 @@
       "photo": "assets/state-ding-xuexiang.svg",
       "photoAlt": "丁薛祥姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -380,7 +400,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1955-02",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "广东兴宁",
+        "careerStart": "1973-08",
+        "education": "厦门大学财政金融系财政学专业，研究生；经济学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副总理",
         "displayedTitle": null,
@@ -458,6 +486,8 @@
       "photo": "assets/state-he-lifeng.svg",
       "photoAlt": "何立峰姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -484,7 +514,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1964-08",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "河南罗山",
+        "careerStart": "1985-09",
+        "education": "清华大学经济管理学院数量经济学专业，在职研究生；经济学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副总理",
         "displayedTitle": null,
@@ -562,6 +600,8 @@
       "photo": "assets/state-zhang-guoqing.svg",
       "photoAlt": "张国清姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -588,7 +628,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1962-07",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "黑龙江望奎",
+        "careerStart": "1982-08",
+        "education": "哈尔滨工业大学金属材料及工艺系压力加工专业，研究生；工学硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副总理",
         "displayedTitle": null,
@@ -666,6 +714,8 @@
       "photo": "assets/state-liu-guozhong.svg",
       "photoAlt": "刘国中姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -692,7 +742,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1957-07",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "福建福州",
+        "careerStart": "1974-07",
+        "education": "中央党校大学",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "国务委员",
         "displayedTitle": null,
@@ -770,6 +828,8 @@
       "photo": "assets/state-wang-xiaohong.svg",
       "photoAlt": "王小洪姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -797,7 +857,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1964-11",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "birthplace": "江苏南京",
+        "careerStart": "1984-08",
+        "education": "太原机械学院机械工程系机械制造工艺与设备专业，大学",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "国务委员",
         "displayedTitle": null,
@@ -880,6 +948,8 @@
       "photo": "assets/state-wu-zhenglong.svg",
       "photoAlt": "吴政隆姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -906,7 +976,15 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1959-12",
+        "sex": "女",
+        "ethnicity": "白族",
+        "birthplace": "贵州织金",
+        "careerStart": "1977-03",
+        "education": "中央党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "国务委员",
         "displayedTitle": null,
@@ -984,6 +1062,8 @@
       "photo": "assets/state-shen-yiqin.svg",
       "photoAlt": "谌贻琴姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1009,8 +1089,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-24T09:39:51+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-31",
+          "title": "全省退役军人代表座谈会召开",
+          "url": "http://www.shandong.gov.cn/art/2026/7/31/art_219047_734645.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府周乃翔领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1961-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "省长",
         "displayedTitle": "省长",
@@ -1088,6 +1182,8 @@
       "photo": "assets/sd-zhou-naixiang.svg",
       "photoAlt": "周乃翔姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1113,8 +1209,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-24T09:40:26+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-25",
+          "title": "中央安全生产考核巡查组第十六组向山东省反馈明查暗访情况",
+          "url": "http://www.shandong.gov.cn/art/2026/7/25/art_345374_734108.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府张海波领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1969-05",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；公共管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1192,6 +1302,8 @@
       "photo": "assets/sd-zhang-haibo.svg",
       "photoAlt": "张海波姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1217,8 +1329,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-18T08:54:12+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-18",
+          "title": "全省高标准农田建设突出问题整治推进会议召开",
+          "url": "http://www.shandong.gov.cn/art/2026/7/18/art_317097_733350.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府陈平领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1967-08",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生；高级管理人员工商管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1296,6 +1422,8 @@
       "photo": "assets/sd-chen-ping.svg",
       "photoAlt": "陈平姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1321,8 +1449,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-19T09:39:02+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-06-11",
+          "title": "第二届全国全民健身大赛在青岛开幕",
+          "url": "http://www.shandong.gov.cn/art/2026/6/11/art_317105_729397.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府王桂英领导活动栏目收录的公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1972-02",
+        "sex": "女",
+        "ethnicity": "汉族",
+        "education": "研究生；经济学博士",
+        "party": "致公党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1400,6 +1542,8 @@
       "photo": "assets/sd-wang-guiying.svg",
       "photoAlt": "王桂英姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1425,8 +1569,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-15T08:53:26+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-06-18",
+          "title": "省领导参加第七届跨国公司领导人青岛峰会平行活动",
+          "url": "http://www.shandong.gov.cn/art/2026/6/18/art_350069_730214.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府温暖领导活动栏目收录的公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1971-03",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1504,6 +1662,8 @@
       "photo": "assets/sd-wen-nuan.svg",
       "photoAlt": "温暖姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1529,8 +1689,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-21T08:52:07+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-30",
+          "title": "周乃翔在调研铁路规划建设并出席工作推进会议时强调 攻坚克难 凝聚合力 扎实推动铁路高质量发展",
+          "url": "http://www.shandong.gov.cn/art/2026/7/30/art_364481_734552.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府李晓龙领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1973-01",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "在职研究生；管理学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1608,6 +1782,8 @@
       "photo": "assets/sd-li-xiaolong.svg",
       "photoAlt": "李晓龙姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1633,8 +1809,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-24T08:58:34+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-30",
+          "title": "省政协召开月度协商会 围绕“推动人工智能产业高质量发展”协商议政",
+          "url": "http://www.shandong.gov.cn/art/2026/7/30/art_356240_734546.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府孙喜民领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1971-10",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "在职研究生；管理学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1712,6 +1902,8 @@
       "photo": "assets/sd-sun-ximin.svg",
       "photoAlt": "孙喜民姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1737,8 +1929,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-21T11:20:01+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-30",
+          "title": "林武在济南、山东大学调研时强调 一体推进教育科技人才发展 推动高质量发展不断取得新成效",
+          "url": "http://www.shandong.gov.cn/art/2026/7/30/art_366181_734538.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府闫剑波领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1971-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；工商管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1816,6 +2022,8 @@
       "photo": "assets/sd-yan-jianbo.svg",
       "photoAlt": "闫剑波姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1841,8 +2049,22 @@
       "verifiedAt": "2026-07-24T11:47:34+08:00",
       "publisherUpdatedAt": "2026-07-22T08:57:58+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-31",
+          "title": "全省退役军人代表座谈会召开",
+          "url": "http://www.shandong.gov.cn/art/2026/7/31/art_367780_734648.html",
+          "source": "山东省人民政府",
+          "summary": "山东省政府夏凤俭领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1971-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；法律硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副省长",
         "displayedTitle": "副省长",
@@ -1920,6 +2142,8 @@
       "photo": "assets/sd-xia-fengjian.svg",
       "photoAlt": "夏凤俭姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -1946,7 +2170,13 @@
       "publisherUpdatedAt": "2026-06-11T14:41:38+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1967-03",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "在职研究生；哲学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "秘书长",
         "displayedTitle": "秘书长",
@@ -2024,6 +2254,8 @@
       "photo": "assets/sd-xu-wen.svg",
       "photoAlt": "徐闻姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -2157,6 +2389,8 @@
       "photo": "assets/qd-ren-gang.png",
       "photoAlt": "任刚官方人物照片",
       "photoCredit": "照片来源：青岛政务网任刚人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": {
         "photo": {
           "localAsset": "assets/qd-ren-gang.png",
@@ -2681,6 +2915,8 @@
       "photo": "assets/qd-han-yaodong.png",
       "photoAlt": "韩耀东官方人物照片",
       "photoCredit": "照片来源：青岛政务网韩耀东人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -2799,6 +3035,8 @@
       "photo": "assets/qd-zhao-shengcun.jpg",
       "photoAlt": "赵胜村官方人物照片",
       "photoCredit": "照片来源：青岛政务网赵胜村人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -2917,6 +3155,8 @@
       "photo": "assets/qd-zhao-yan.jpg",
       "photoAlt": "赵燕官方人物照片",
       "photoCredit": "照片来源：青岛政务网赵燕人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -3035,6 +3275,8 @@
       "photo": "assets/qd-yu-ruibo.jpg",
       "photoAlt": "于瑞波官方人物照片",
       "photoCredit": "照片来源：青岛政务网于瑞波人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -3153,6 +3395,8 @@
       "photo": "assets/qd-gao-jian.jpg",
       "photoAlt": "高健官方人物照片",
       "photoCredit": "照片来源：青岛政务网高健人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -3271,6 +3515,8 @@
       "photo": "assets/qd-bian-cheng.png",
       "photoAlt": "卞成官方人物照片",
       "photoCredit": "照片来源：青岛政务网卞成人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -3381,6 +3627,8 @@
       "photo": "assets/qd-li-hucheng.jpg",
       "photoAlt": "李虎成官方人物照片",
       "photoCredit": "照片来源：青岛政务网李虎成人物页",
+      "photoKind": "official-source",
+      "photoRightsStatus": "review-required",
       "profileSupplement": null,
       "mediaRightsNote": "照片来自列明的政府人物页；转载与复用权利状态仍需复核。"
     },
@@ -3406,8 +3654,22 @@
       "verifiedAt": "2026-07-24T11:48:20+08:00",
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-31",
+          "title": "市政府党组召开扩大会议",
+          "url": "https://www.jinan.gov.cn/col/col94093/art/2026/art_317f2c46398b9f39613d5f93a70dabb3.html",
+          "source": "济南市人民政府",
+          "summary": "济南市政府于海田人物页领导活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1969-09",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "研究生；工学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "市长",
         "displayedTitle": "市长",
@@ -3485,6 +3747,8 @@
       "photo": "assets/jn-yu-haitian.svg",
       "photoAlt": "于海田姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -3511,7 +3775,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1969-11",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；公共管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "市委常委、副市长",
@@ -3589,6 +3859,8 @@
       "photo": "assets/jn-lu-tao.svg",
       "photoAlt": "吕涛姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -3615,7 +3887,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1974-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "市委常委、副市长",
@@ -3693,6 +3971,8 @@
       "photo": "assets/jn-ren-qinghu.svg",
       "photoAlt": "任庆虎姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -3719,7 +3999,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1969-05",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "在职研究生；工学博士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -3797,6 +4083,8 @@
       "photo": "assets/jn-wang-maozhen.svg",
       "photoAlt": "王茂祯姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -3823,7 +4111,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1971-08",
+        "sex": "女",
+        "ethnicity": "汉族",
+        "education": "研究生；经济学博士",
+        "party": "民建会员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -3901,6 +4195,8 @@
       "photo": "assets/jn-yang-li.svg",
       "photoAlt": "杨丽姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -3927,7 +4223,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1977-03",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4005,6 +4307,8 @@
       "photo": "assets/jn-ren-guangfeng.svg",
       "photoAlt": "任广锋姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4031,7 +4335,13 @@
       "publisherUpdatedAt": "2026-06-18T14:35:08+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1971-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4109,6 +4419,8 @@
       "photo": "assets/jn-ma-zhiyong.svg",
       "photoAlt": "马志勇姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4135,7 +4447,13 @@
       "publisherUpdatedAt": null,
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1970-10",
+        "sex": "男",
+        "ethnicity": "回族",
+        "education": "省委党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "秘书长",
         "displayedTitle": "秘书长",
@@ -4213,6 +4531,8 @@
       "photo": "assets/jn-xu-ming.svg",
       "photoAlt": "续明姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4238,8 +4558,22 @@
       "verifiedAt": "2026-07-24T11:51:07+08:00",
       "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2026-07-27",
+          "title": "张明康在全市文旅产业高质量发展工作会议上强调 塑强“仙境海岸游”核心文旅品牌 开创文旅产业高质量发展新局面",
+          "url": "https://www.yantai.gov.cn/col/col48054/art/2026/art_f811e03b072e5db5f9552fccf060e427.html",
+          "source": "烟台市人民政府",
+          "summary": "烟台市政府张明康会议活动栏目收录的最新公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1973-07",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "市长",
         "displayedTitle": "市委副书记、市长",
@@ -4317,6 +4651,8 @@
       "photo": "assets/yt-zhang-mingkang.svg",
       "photoAlt": "张明康姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4343,7 +4679,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:17+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1977-01",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；工商管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "山东省人民政府副秘书长，烟台市委常委、副市长，山东省第十一批援藏干部领队",
@@ -4421,6 +4763,8 @@
       "photo": "assets/yt-shen-jian.svg",
       "photoAlt": "沈健姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4447,7 +4791,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:16+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1971-05",
+        "sex": "女",
+        "ethnicity": "汉族",
+        "education": "大学；公共管理硕士",
+        "party": "民革"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4525,6 +4875,8 @@
       "photo": "assets/yt-sui-zilin.svg",
       "photoAlt": "隋子林姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4550,8 +4902,22 @@
       "verifiedAt": "2026-07-24T11:51:07+08:00",
       "publisherUpdatedAt": "2026-07-24T11:22:16+08:00",
       "sourceHealth": "reachable",
-      "recentNews": [],
-      "profileBasics": null,
+      "recentNews": [
+        {
+          "date": "2025-05-03",
+          "title": "张涛同志视频巡查全市部分景区景点治安情况",
+          "url": "https://www.yantai.gov.cn/art/2025/5/3/art_108141_3253303.html",
+          "source": "烟台市人民政府",
+          "summary": "烟台市政府张涛会议活动栏目收录的公开报道。"
+        }
+      ],
+      "profileBasics": {
+        "birthMonth": "1968-11",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "中央党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4629,6 +4995,8 @@
       "photo": "assets/yt-zhang-tao.svg",
       "photoAlt": "张涛姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4655,7 +5023,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:21+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1975-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；公共管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4733,6 +5107,8 @@
       "photo": "assets/yt-xie-pengfei.svg",
       "photoAlt": "谢鹏飞姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4759,7 +5135,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1972-06",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生；公共管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4837,6 +5219,8 @@
       "photo": "assets/yt-lin-yutao.svg",
       "photoAlt": "林钰涛姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4863,7 +5247,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:20+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1974-12",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "大学；公共管理硕士",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "副市长",
         "displayedTitle": "副市长",
@@ -4941,6 +5331,8 @@
       "photo": "assets/yt-liu-haibin.svg",
       "photoAlt": "刘海彬姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     },
@@ -4967,7 +5359,13 @@
       "publisherUpdatedAt": "2026-07-24T11:22:21+08:00",
       "sourceHealth": "reachable",
       "recentNews": [],
-      "profileBasics": null,
+      "profileBasics": {
+        "birthMonth": "1972-05",
+        "sex": "男",
+        "ethnicity": "汉族",
+        "education": "省委党校研究生",
+        "party": "中共党员"
+      },
       "fieldValues": {
         "directoryCategory": "秘书长",
         "displayedTitle": "烟台市政府秘书长",
@@ -5045,6 +5443,8 @@
       "photo": "assets/yt-zhao-xiaofeng.svg",
       "photoAlt": "赵晓峰姓名档案图",
       "photoCredit": "本站公开展示的是自制姓名档案图，不是人物肖像。",
+      "photoKind": "name-card",
+      "photoRightsStatus": "self-authored",
       "profileSupplement": null,
       "mediaRightsNote": "本站公开展示的是自制姓名档案图，不重新发布政府网站原始照片。"
     }
